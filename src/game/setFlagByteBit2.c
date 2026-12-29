@@ -1,0 +1,6 @@
+#include "common.h"
+
+/* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
+/* Sets bit 2 (0x04) of the flags byte it is given. */ void setFlagByteBit2(u8 *flags) {
+    *flags |= 4;
+}

@@ -1,0 +1,67 @@
+name: Space Invaders (North America)
+sha1: 6850205eace572ae1aa31100320ad8df1b8db37e
+options:
+  disassemble_all: true
+  auto_decompile_empty_functions: false
+  basename: spaceinvaders
+  target_path: baserom.z64
+  elf_path: build/spaceinvaders.elf
+  base_path: .
+  platform: n64
+  compiler: KMC
+  ld_script_path: spaceinvaders.ld
+  ld_dependencies: true
+  find_file_boundaries: true
+  header_encoding: ASCII
+  o_as_suffix: true
+  use_legacy_include_asm: false
+  mips_abi_float_regs: o32
+  symbol_addrs_path:
+  - symbol_addrs.txt
+  reloc_addrs_path:
+  - reloc_addrs.txt
+  extensions_path: tools/splat_ext
+  rodata_string_guesser_level: 2
+  data_string_guesser_level: 2
+  create_bss_pads: false
+segments:
+- name: header
+  type: header
+  start: 0
+- name: ipl3
+  type: bin
+  start: 64
+- name: entry
+  type: code
+  start: 4096
+  vram: 2147484672
+  subsegments:
+  - - 4096
+    - hasm
+- name: main
+  type: code
+  start: 4176
+  vram: 2147484752
+  follows_vram: entry
+  bss_size: 306224
+  subsegments:
+  - - 4176
+    - c
+    - main
+  - - 20616
+    - c
+    - main_005088
+  - - 20672
+    - c
+    - main_0050C0
+  - - 435056
+    - rodata
+    - main_data_6A370
+  - - 435136
+    - data
+  - type: bss
+    vram: 2148128512
+- type: bin
+  start: 647936
+  follows_vram: main
+- - 8388608

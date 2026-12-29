@@ -1,0 +1,8 @@
+#include "common.h"
+
+/* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
+s32 readCartStream(s32);                             /* extern */
+
+/* Reads one byte from the cart stream whose pointer is stored at *streamRef; returns the low 8 bits of readCartStream's result. */ s32 readCartStreamByte(s32 *streamRef) {
+    return readCartStream(*streamRef) & 0xFF;
+}

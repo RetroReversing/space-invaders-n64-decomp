@@ -1,0 +1,35 @@
+#include "common.h"
+
+typedef struct {
+    void *unk0;
+    s16 unk4;
+    s16 unk6;
+} UnkEntry;
+
+extern UnkEntry gEntryTable[];
+extern s32 D_800AFC60;
+extern u16 D_800AFC64;
+
+s32 allocEntrySlot(void);
+void setObjSlotWord(void *, s32, u16);
+void setObjSlotData(void *, s32, s32, f32);
+void setObjScale(void *, f32 *);
+
+/* Claims a free entry slot for a new effect object with default word, data and unit scale. Returns the object, or NULL when no slot is free. */ void *allocEffectObj(void) {
+    f32 sp10[3];
+    s32 slot;
+    void *obj;
+
+    slot = allocEntrySlot();
+    if (slot == -1) {
+        return NULL;
+    }
+    obj = gEntryTable[slot].unk0;
+    setObjSlotWord(obj, 0, D_800AFC64);
+    setObjSlotData(obj, D_800AFC60, 0, 1000.0f);
+    sp10[0] = 1.0f;
+    sp10[1] = 1.0f;
+    sp10[2] = 1.0f;
+    setObjScale(obj, sp10);
+    return obj;
+}

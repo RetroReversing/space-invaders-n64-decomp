@@ -1,0 +1,13 @@
+#include "common.h"
+
+/* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
+s32 setInterruptsEnabled(s32);                             /* extern */
+extern s32 nuScEventHook;
+
+/* Stores the nuSys scheduler event hook in nuScEventHook with interrupts disabled. */ void setNuScEventHook(s32 hook) {
+    s32 savedInt;
+
+    savedInt = setInterruptsEnabled(1);
+    nuScEventHook = hook;
+    setInterruptsEnabled(savedInt);
+}
