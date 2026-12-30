@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 slotFlashState[];
 void setObjPosition(void *arg0, void *arg1);
 void enableObj(void *arg0);
@@ -186,3 +186,4 @@ typedef struct {
         soundCommand(0xBBF, 0, 1, 0, 0);
     }
 }
+

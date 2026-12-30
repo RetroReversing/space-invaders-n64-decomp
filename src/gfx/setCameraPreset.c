@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s16 cameraPreset;
 extern f32 D_80070114[];
 extern f32 D_80070118[];

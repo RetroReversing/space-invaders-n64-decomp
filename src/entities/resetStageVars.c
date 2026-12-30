@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
 typedef s32 M2C_UNK;
@@ -163,3 +163,5 @@ extern s32 slotCountdownCount;
     D_800B5AC4 = 100.0f;
     D_800B5AC8 = 150.0f;
 }
+
+

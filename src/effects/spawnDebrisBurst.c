@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[0x8];
     f32 x;
@@ -52,3 +52,4 @@ s32 spawnDebrisBurst(BurstSource *source) {
     source->activeCount = 0;
     return 1;
 }
+

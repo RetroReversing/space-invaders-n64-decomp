@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to nuGfxThread in SHADOWGATE64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to nuGfxThread in Mega Man 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to nuGfxThread in RAZOR FREESTYLE (local match library) (matched), with its names changed by decompdecomp */
@@ -44,3 +44,4 @@ void nuGfxThread(void) {
         }
     }
 }
+

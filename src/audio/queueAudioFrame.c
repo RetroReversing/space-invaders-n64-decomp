@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct Acmd Acmd;
 typedef struct OSMesgQueue_s OSMesgQueue;
 typedef void *OSMesg;
@@ -69,3 +69,4 @@ s32 queueAudioFrame(void *task, void *prevBuf) {
     }
     return 0;
 }
+

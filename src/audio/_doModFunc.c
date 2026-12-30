@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8003A60C in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80069D0C in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80097E58 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -109,3 +109,4 @@ extern f64 D_8009D4F8;
   phase = ((f64) absPhase) - D_8009D4F8;
   return (*((f32 *) (((char *) lfo) + 0x1C))) * ((f32) phase);
 }
+

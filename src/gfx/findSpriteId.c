@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 stringCompare(u8 *, u8 *); /* matched callee */
 typedef struct {
     u8 name[0x20];
@@ -19,3 +19,4 @@ s16 findSpriteId(u8 *name) {
     }
     return -1;
 }
+

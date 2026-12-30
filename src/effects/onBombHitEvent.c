@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void startScreenWobble();
 void setObjVec3(void *, f32, f32, f32); /* matched callee */
 void releaseEffect();
@@ -97,3 +97,4 @@ typedef struct {
         releaseEffect(*targetSlot);
     }
 }
+

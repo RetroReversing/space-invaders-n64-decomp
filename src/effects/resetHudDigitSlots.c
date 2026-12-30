@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void clearObjBit0(void *);
 void freeHudTextSlot(s32);
 void clearHudGroup(s32);
@@ -53,3 +53,4 @@ extern UnkEntry hudDigitSlots[];
         }
     }
 }
+

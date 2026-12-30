@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void storeQuadVtx(s32, s32, void *);
 void setQuadVtxUV(s32, s32, f32, f32);
 void setQuadVtxColor(s32, s32, s32);
@@ -66,3 +66,4 @@ extern s32 effectQuadRight;
     setQuadVtxColor(effectQuadRight, 3, 0x5050FF8F);
     setQuadVtxUV(effectQuadRight, 3, 0.0f, 0.0f);
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8009D170 in SHADOWGATE64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800806E0 in PPG CHEMICAL X (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8013A508 in Re-Volt (local match library) (matched), with its names changed by decompdecomp */
@@ -36,3 +36,5 @@ inline static int inline_fn(int arg0)
 {
   return inline_fn(0 - 1);
 }
+
+

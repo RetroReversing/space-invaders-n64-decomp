@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80037974 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800672B4 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80095344 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -102,3 +102,4 @@ void alLoadNew(void *load, s32 (*arg1)(void *), s32 bufSize) {
     *(s32 *)((s8 *)load + 0x40) = 1;
     *(s32 *)((s8 *)load + 0x44) = 0;
 }
+

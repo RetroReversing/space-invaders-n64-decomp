@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 pfsCurChannel;
 extern void requestScReply(void);
 
@@ -51,3 +51,4 @@ s32 selectPfsChannel(void) {
     }
     return presentCount > 0;
 }
+

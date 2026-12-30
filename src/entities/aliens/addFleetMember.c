@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 m0;
     u8 pad1[0x1F];
@@ -35,3 +35,4 @@ extern Unk34484 fleetSlots[];
     }
     return 0;
 }
+

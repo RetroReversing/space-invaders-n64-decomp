@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void storePosition(void *, u16, u16);
 void addPosRefOffset(void *, s32, s32);
 extern u8 D_800E73B8;
@@ -51,3 +51,4 @@ typedef struct {
         D_800E73B8 = 2;
     }
 }
+

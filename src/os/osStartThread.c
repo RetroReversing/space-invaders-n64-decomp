@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8001CD20 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80012300 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8005F200 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
@@ -142,3 +142,4 @@ void __osDispatchThread(void);
 
     __osRestoreInt(savedMask);
 }
+

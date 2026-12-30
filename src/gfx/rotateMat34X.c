@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 f32 sinAngle(s16);
 
 /* Rotates a 3x4 matrix (row-major, 12 floats) about the X axis by angle, changing only its Y and Z columns. */
@@ -24,3 +24,4 @@ void rotateMat34X(f32 *mtx, s16 angle) {
     mtx[10] = cosA * tmp - sinA * mtx[11];
     mtx[11] = sinA * tmp + cosA * mtx[11];
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void vec3FixedToFloat();
 void duplicateSpriteObj();
 s32 func_800056D0(s32, s32, s32);
@@ -174,3 +174,4 @@ extern char childSlotData[];
     }
     D_800E6DA0 = gSpriteCount;
 }
+

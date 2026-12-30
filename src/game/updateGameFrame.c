@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setPlayerOneFlag(s32);
 u8 getPlayerByte2(s32);
 void sendSchedSyncRequest(void);
@@ -231,3 +231,4 @@ extern s32 D_800E774C[];
         }
     }
 }
+

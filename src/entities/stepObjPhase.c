@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setStageSlot(s32, s32, s32);
 s32 refreshHudSlot(s32);
 extern u8 soundsDisabled;

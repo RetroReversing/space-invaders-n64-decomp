@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800900D0 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80032570 in WRESTLEMANIA 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80021470 in FIGHTER DESTINY2 (local match library) (matched), with its names changed by decompdecomp */
@@ -622,3 +622,4 @@ extern OSDevMgr D_80079990;
     __osRestoreInt(saveMask);
     return baseTime + ticksSinceBase;
 }
+

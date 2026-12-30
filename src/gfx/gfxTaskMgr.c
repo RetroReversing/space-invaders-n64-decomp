@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* fitted from the matched look-alike nuGfxTaskMgr in PENNY RACERS (99% similar) by autopilot */
 s32 setInterruptsEnabled(s32);
 s32 osCreateMesgQueue(s32 *, s32 *, s32);
@@ -44,3 +44,4 @@ extern s32 gfxTaskQueue;
     }
     return pending;
 }
+

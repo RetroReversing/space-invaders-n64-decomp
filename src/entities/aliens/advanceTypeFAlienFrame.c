@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[4];
     s32 f04;
@@ -17,3 +17,4 @@ s32 setTypeFAlienFrame(s32, s32, u32);
     setTypeFAlienFrame(alien->f04, 0, frame);
     return 0;
 }
+

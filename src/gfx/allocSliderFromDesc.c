@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -26,3 +26,4 @@ s32 allocPrimSlider(s32, s32, s32, s32, s32);         /* extern */
     outHandle = M2C_FIELD(sliderDesc, s32 **, 4);
     *outHandle = allocPrimSlider(M2C_FIELD(sliderDesc, s32 *, 8), M2C_FIELD(sliderDesc, s32 *, 0xC), M2C_FIELD(sliderDesc, s32 *, 0x10), M2C_FIELD(sliderDesc, s32 *, 0x14), (s32) M2C_FIELD(sliderDesc, u8 *, 0x1F));
 }
+

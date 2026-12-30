@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     s32 unk00;
     u8 pad04[0x84];
@@ -26,3 +26,4 @@ extern s32 D_800B0490[];
         playSeqTrack(seqId, D_800B0490[obj->unk128], 0.0f, 2);
     }
 }
+

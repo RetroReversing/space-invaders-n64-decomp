@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800252C0 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80001B20 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800181D0 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -78,3 +78,4 @@ s32 __osProbeTLB(s32);
   }
   return vaddr & 0x1FFFFFFF;
 }
+

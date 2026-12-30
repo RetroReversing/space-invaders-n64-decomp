@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 loadScaledModel(s32, s32, void *);
 extern u16 unloadTimer;
 extern char D_8006E328[];
@@ -13,3 +13,4 @@ extern char D_8006E328[];
     *loadTicks = unloadTimer - startTick;
     return result;
 }
+

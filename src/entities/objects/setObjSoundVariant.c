@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjSlotData(void *, s32, s32, f32);
 void setObjSlotWord(void *, s32, s16);
 extern u8 soundsDisabled;
@@ -16,3 +16,4 @@ extern s32 gObjModelMuted;
     setObjSlotWord(obj, 0, 0);
     setObjSlotData(obj, gObjModelSound, 0, 1000.0f);
 }
+

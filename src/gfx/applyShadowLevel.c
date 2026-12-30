@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setShadowParams(void *arg0, s32 arg1, s32 arg2);
 
 typedef struct {
@@ -49,3 +49,4 @@ typedef struct {
         }
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 spriteObjPool[];
 extern u8 lastSpriteObjIndex[];
 extern u8 spriteObjFlags[];
@@ -25,3 +25,4 @@ loop_1:
     *(s16 *)(lastSpriteObjIndex + flagOffset) = index;
     return obj;
 }
+

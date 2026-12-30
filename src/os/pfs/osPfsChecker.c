@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80023A60 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80017B40 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80092F30 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -239,3 +239,4 @@ extern void bzero(void *, int);
 
     return 0;
 }
+

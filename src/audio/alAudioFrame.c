@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8002060C in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80036F8C in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8005FB6C in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
@@ -4354,3 +4354,4 @@ static s32 __nextSampleTime(ALSynth *drvr, ALPlayer **client);
 
     return cmdEnd;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80002840 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800160C0 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8002F050 in WWF No Mercy (local match library) (matched), with its names changed by decompdecomp */
@@ -239,3 +239,4 @@ typedef struct {
         }
     }
 }
+

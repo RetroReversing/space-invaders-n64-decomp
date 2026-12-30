@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     s32 unk0[13];
 } SaveDefaults;
@@ -83,3 +83,4 @@ ok:
 done:
     osSendMesg(*(s32 *)((s8 *)request + 8), 0, 0);
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern void (*nuScEventHook)();
 extern s32 nuScRetraceCount;
 extern s32 __osShutdown;
@@ -37,3 +37,4 @@ void nuScEventThread(void)
         }
     }
 }
+

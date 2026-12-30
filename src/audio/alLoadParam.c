@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800385E0 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80067CD0 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80095D60 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -8059,3 +8059,4 @@ alLoadParam(void *filterObj, s32 paramID, void *param)
             break;
     }
 }
+

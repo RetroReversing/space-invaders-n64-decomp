@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8006D000 in MAGICAL TETRIS (matched), with its names changed by decompdecomp */
 /* identical to strcpy in Ready to Rumble (matched), with its names changed by decompdecomp */
 /* identical to func_800A0B40 in READY 2 RUMBLE (matched), with its names changed by decompdecomp */
@@ -65,3 +65,4 @@
         }
     }
 }
+

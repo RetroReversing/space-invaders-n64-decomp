@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 acquireSpriteObj(s16);
 s16 findSpriteId(s32);
 
@@ -11,3 +11,4 @@ s16 findSpriteId(s32);
     }
     return acquireSpriteObj(spriteId);
 }
+

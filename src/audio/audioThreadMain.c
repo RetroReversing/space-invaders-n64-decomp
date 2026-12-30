@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void updateSoundFrame(void);
 void nuScAddClient(void *, s32, s16);
 void osCreateMesgQueue(void *, s32, s32);
@@ -37,3 +37,4 @@ void audioThreadMain(void) {
     }
     closeAudioDriver();
 }
+

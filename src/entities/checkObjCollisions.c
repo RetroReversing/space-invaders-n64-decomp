@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 testAlienGridHit(s32, s32);
 s32 testObjBeyondLeft(s32);
 s32 testObjBeyondRight(s32);
@@ -56,3 +56,4 @@ s32 noMask200HitCheck(s32);
 
     return hitFlag;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void queueSpriteRelease(void *);
 u32 randomU32(void);
 extern void *D_800BECF4;
@@ -64,3 +64,4 @@ extern u8 soundsDisabled;
         }
     }
 }
+

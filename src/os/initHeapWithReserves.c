@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct HeapBlock {
     /* 0x00 */ u16 flags;
     /* 0x02 */ s16 tag;
@@ -64,3 +64,4 @@ void initHeapWithReserves(HeapBlock *start, HeapBlock *end, ReserveEntry *reserv
         } while (reserved->addr != NULL);
     }
 }
+

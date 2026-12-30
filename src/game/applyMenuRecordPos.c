@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[0x4];
     s32 **objRef;
@@ -15,3 +15,4 @@ void setObjXY(s32 *, u16, u16);
 void applyMenuRecordPos(MenuPosRecord *rec) {
     setObjXY(*rec->objRef, rec->x, rec->y);
 }
+

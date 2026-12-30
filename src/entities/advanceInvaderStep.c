@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef u64 OSTime;
 extern u8 D_80070217;
 extern u8 soundsDisabled;
@@ -196,3 +196,4 @@ block_39:
         D_8007035C = gTotalTime;
     }
 }
+

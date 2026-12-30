@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 slotHighWater;
 extern s32 slotRecs;
 extern u8 slotInUse[];
@@ -33,3 +33,4 @@ loop_1:
     }
     goto loop_1;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
 typedef s32 M2C_UNK;
@@ -67,3 +67,4 @@ void updateShrinkFlash(void *effectObj) {
     }
     M2C_FIELD(effectObj, s8 *, 0x82) = 3;
 }
+

@@ -1,5 +1,5 @@
-#include "common_local_source_1047972020226.h"
-
+#include "decompdecomp_sync_b5d26550af6ed14494f2.h"
+#line 1 "func.c"
 void storeCameraYaw(s16);
 s32 setScreenSize(s32 width, s32 height);
 s32 setClipPlanes(f32 nearPlane, f32 farPlane);

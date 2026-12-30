@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     f32 x;
     f32 y;
@@ -84,3 +84,4 @@ void moveObjTowardsXY(Part *, Vec3 *, f32);
         moveObjTowardsXY(partsCopy.parts[i], &anchorPosCopy, chain->unk88);
     }
 }
+

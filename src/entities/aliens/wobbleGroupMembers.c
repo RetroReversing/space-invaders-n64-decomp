@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 wobblePhase;
 
 typedef struct {
@@ -37,3 +37,4 @@ typedef struct {
     }
     wobblePhase = (wobblePhase + 1) & 1;
 }
+

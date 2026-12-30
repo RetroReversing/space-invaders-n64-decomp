@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct FrprimFontSlot FrprimFontSlot;
 
 /* Request block for a frprim font: where to store the slot pointer, the font id, the source data and the font kind. */
@@ -21,3 +21,4 @@ void requestFrprimFont(FrprimFontRequest *req) {
     resultOut = req->resultOut;
     *resultOut = allocFrprimFont(*req->fontId, req->fontData, req->fontKind);
 }
+

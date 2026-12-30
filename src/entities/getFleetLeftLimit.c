@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern char fleetSlots[];
 
 /* Returns the left limit (+0x8C) of fleet slot index as a float, or 0 when the index is out of range or the slot is not in use. */ f32 getFleetLeftLimit(s32 index) {
@@ -13,3 +13,4 @@ extern char fleetSlots[];
     }
     return 0.0f;
 }
+

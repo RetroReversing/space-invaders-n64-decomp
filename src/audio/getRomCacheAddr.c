@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct DmaLink {
     struct DmaLink *next;
     struct DmaLink *prev;
@@ -82,3 +82,4 @@ extern u32 D_8006E24C;
     }
     return osVirtualToPhysical(romCacheList);
 }
+

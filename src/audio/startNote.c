@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u16 flags;
     u8 pad2;
@@ -124,3 +124,4 @@ fail:
     }
     return 0;
 }
+

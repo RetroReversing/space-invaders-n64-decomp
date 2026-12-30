@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjSlotData(void *, s32, s32, f32);
 s32 setObjScale(void *, f32 *);
 s32 setObjSlotWord(void *, s32, u16);
@@ -72,3 +72,4 @@ extern u16 D_800AFC5E;
     resetObjState(obj);
     return obj;
 }
+

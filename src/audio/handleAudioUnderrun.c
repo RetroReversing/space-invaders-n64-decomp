@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8005CC60 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80075F20 in Wipeout 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8008ECA0 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -22,3 +22,4 @@ extern s32 audioUnderrunFlag;
         audioUnderrunFlag = 0;
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 unk0[4];
     s32 unk4;
@@ -27,3 +27,4 @@ extern SoundSource sndSources[];
     source->unk1E = pitchCents;
     setNotePitch(source->unk4, (s16)(pitchCents + source->unk1C));
 }
+

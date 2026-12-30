@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 void enableObj(void *);
 s32 setObjMirroredX(void *, s32);
@@ -67,3 +67,4 @@ void spawnUfo(s32 fromRight, f32 y) {
         }
     }
 }
+

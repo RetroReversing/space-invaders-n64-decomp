@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
 #define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
@@ -229,3 +229,4 @@ extern s32 gPlayers;
     }
     setObjPosition(M2C_FIELD(ufo, void **, 0), (s8 *)ufo + 0x28);
 }
+

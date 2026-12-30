@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8001AF20 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to osViSetMode in MarioTennis (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80066E10 in PAPER MARIO (local match library) (matched), with its names changed by decompdecomp */
@@ -79,3 +79,4 @@ extern void *viNextCtx;
   *((s32 *) (viCtx + 0xC)) = (s32) (*((s32 *) (((char *) (*modeSlot)) + 4)));
   __osRestoreInt(savedInt, modeValue);
 }
+

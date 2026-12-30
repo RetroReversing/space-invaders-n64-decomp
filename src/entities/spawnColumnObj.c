@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern void spawnObjAt(f32 *);
 extern f32 columnXPositions[];
 extern u8 soundsDisabled;
@@ -17,3 +17,4 @@ extern u8 soundsDisabled;
     pos[1] = 680.0f;
     spawnObjAt(pos);
 }
+

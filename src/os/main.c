@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* fitted from the matched look-alike main in TWINE (94% similar) by autopilot */
 /* adapted from similar verified C in boot_start in V-RALLY-PAL (matched), with its names changed by decompdecomp */
 s32 osCreateThread();
@@ -18,3 +18,4 @@ extern s32 bootGameThreads;
     osCreateThread(idleThread, 0x49444C45, &bootGameThreads, 0, idleThreadStack + 0x7D50, 10);
     osStartThread(idleThread);
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[0x4];
     u8 m4;
@@ -35,3 +35,4 @@ extern s32 sndpDriver;
     sndAllocating--;
     return 0;
 }
+

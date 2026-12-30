@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void sndAssert(char *, char *, s32);
 extern u8 zsndSourceInitialized;
 extern u32 D_8006E308;
@@ -31,3 +31,4 @@ extern UnkSource sndSources[];
     zsndSourceInitialized = 1;
     return 0;
 }
+

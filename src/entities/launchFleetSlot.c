@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern char fleetSlots[];
 extern s32 fleetAttackCount;
 void enableObj(void *);
@@ -61,3 +61,4 @@ typedef struct {
         }
     }
 }
+

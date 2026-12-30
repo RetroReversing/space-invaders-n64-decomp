@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad[4];
     s32 flags;
@@ -28,3 +28,4 @@ s32 allocEntrySlot(void) {
     }
     return -1;
 }
+

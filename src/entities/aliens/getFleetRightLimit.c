@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern char fleetSlots[];
 
 /* Returns the right movement limit of an active alien fleet slot (0 if the index is out of range or the slot is inactive). */ f32 getFleetRightLimit(s32 fleetIndex) {
@@ -14,3 +14,4 @@ extern char fleetSlots[];
     }
     return 0.0f;
 }
+

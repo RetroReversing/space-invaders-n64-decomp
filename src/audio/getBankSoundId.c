@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -23,3 +23,4 @@ extern M2C_UNK soundBankSlots;
 /* Returns the sound ID stored at the given index in a loaded sound bank's table. */ s32 getBankSoundId(s32 bankId, s32 index) {
     return M2C_FIELD(((index * 4) + M2C_FIELD(*((M2C_UNK *)((s8 *)&soundBankSlots + ((bankId & 0xFFFF) * 0x10))), s32 *, 4)), s32 *, 0xC);
 }
+

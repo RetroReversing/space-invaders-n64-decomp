@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800394A8 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800689B8 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80096AC0 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -7661,3 +7661,4 @@ _frexpf(f64 x, s32 *exponent)
         --*exponent;
     return (x > 0.0 ? mantissa : -mantissa);
 }
+

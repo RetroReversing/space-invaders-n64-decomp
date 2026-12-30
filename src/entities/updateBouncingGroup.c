@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 f32 sinAngle(s16);
 void setObjMirroredAngle(void *, s16);
@@ -62,3 +62,4 @@ void updateBouncingGroup(Group *group) {
         setObjMirroredAngle(objs[i], -group->ang[i]);
     }
 }
+

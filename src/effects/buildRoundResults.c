@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef u64 OSTime;
 
 OSTime osGetTime(void);
@@ -103,3 +103,4 @@ void buildRoundResults(s32 planet, s32 player) {
             break;
     }
 }
+

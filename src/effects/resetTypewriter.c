@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 char *strcpy(char *, char *);
 extern char *typewriterSourceLines[];
 extern char *typewriterOutputLines[];
@@ -18,3 +18,4 @@ extern s16 typewriterCharIndex;
         typewriterOutputLines[line][0] = 0;
     }
 }
+

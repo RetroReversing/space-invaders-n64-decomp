@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u16 unk0;
     void *unk4;
@@ -56,3 +56,4 @@ s32 loadArchiveEntry(s32, void *);
     entry->unk14 = entry->unkC[1];
     return entry;
 }
+

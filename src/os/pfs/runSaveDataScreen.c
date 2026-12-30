@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 rumblePakInited;
 extern u8 pfsCurChannel;
 void setTextString(void *, const char *);
@@ -435,3 +435,4 @@ extern char D_8009C6DC[];
     }
     return 0;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void cartDmaRead(u32 devAddr, void *dramAddr, s32 size);
 void *heapAlloc(s32, s32);
 extern s32 textureEntryCount;

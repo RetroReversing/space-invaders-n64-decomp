@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Decompresses an LZO1X-compressed buffer into dstBuf and returns the number of bytes written, or 0 on error. */ s32 decompressLzo1x(u8 *dstBuf, u8 *srcBuf, s32 srcLen) {
     u8 *inPtr;
     u8 *outPtr;
@@ -132,3 +132,4 @@
         prev = 1;
     }
 }
+

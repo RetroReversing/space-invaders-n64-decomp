@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 allocSeqTrack(s32, s32);
 s32 freeSeqTrack(u8);
 s32 resetSeqTrack(u8);
@@ -22,3 +22,4 @@ s32 setSeqTrackVolumePan(u8, u8, s8);
     }
     return 0xFF;
 }
+

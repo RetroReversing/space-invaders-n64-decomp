@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjField56(void *, s32);
 extern s32 hiScoreRow;
 extern s32 hiScoreCol;
@@ -35,3 +35,4 @@ extern void *D_800E73B4;
         break;
     }
 }
+

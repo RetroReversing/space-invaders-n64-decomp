@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     /* 0x00 */ u8 active;
     /* 0x01 */ u8 state;
@@ -42,3 +42,4 @@ extern Entry_800B5158 gPlayers[4];
         }
     }
 }
+

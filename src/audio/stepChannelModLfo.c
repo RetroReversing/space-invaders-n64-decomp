@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[0x5];
     u8 f5;
@@ -41,3 +41,4 @@ typedef struct {
         channel->f94->f48->f5 = channel->f65;
     }
 }
+

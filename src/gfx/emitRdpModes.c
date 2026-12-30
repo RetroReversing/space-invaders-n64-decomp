@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u32 w0;
     u32 w1;
@@ -92,3 +92,4 @@ void emitRdpModes(GfxCmd **gfxp, s8 renderMode, s8 combineMode) {
         *gfxp = gfx;
     }
 }
+

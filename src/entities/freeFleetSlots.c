@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 freeGameMemory(s32);
 extern AlienFleet fleetSlots[];
 
@@ -15,3 +15,4 @@ void freeFleetSlots(void) {
         }
     }
 }
+

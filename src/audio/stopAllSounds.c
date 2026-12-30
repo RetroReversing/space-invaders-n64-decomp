@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u16 m0;
     s16 m2;
@@ -46,3 +46,4 @@ extern SoundEntry D_800ABF84[];
     }
     return stillPlaying;
 }
+

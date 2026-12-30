@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -21,3 +21,4 @@ extern f32 m2c_fbits;
 /* Stores a parameter value in the voice's field at offset 4. */ void setVoiceParam(void *voice, s32 value) {
     M2C_FIELD(voice, s32 *, 4) = value;
 }
+

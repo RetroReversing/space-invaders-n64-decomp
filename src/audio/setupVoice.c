@@ -1,5 +1,5 @@
-#include "common_local_source_1047972021488.h"
-
+#include "decompdecomp_sync_90d711df12a71716ffb8.h"
+#line 1 "func.c"
 typedef struct ALParam {
     s32 next;        /* 0x00 */
     s32 delta;       /* 0x04 */
@@ -90,3 +90,4 @@ s32 _allocatePVoice(ALSynth *, ALPVoice **, s16);
     }
     return pvoice != NULL;
 }
+

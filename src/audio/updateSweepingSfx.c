@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -55,3 +55,4 @@ typedef struct { unsigned char pad_0[40]; float field_28; unsigned char pad_2C[2
     setObjPosition(M2C_FIELD(arg0, M2C_UNK **, 0), sfxPos);
     soundCommand(0xFA1, sfxPos, 0, 0, 0);
 }
+

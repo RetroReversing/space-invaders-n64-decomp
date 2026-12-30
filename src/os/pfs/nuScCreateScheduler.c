@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* fitted from the matched look-alike nuScCreateScheduler in PENNY RACERS (96% similar) by autopilot */
 extern u8 osViModeTable[];
 extern u8 nuScEventStack[];
@@ -46,3 +46,4 @@ extern short D_800D9004;
     osCreateThread((char *) &D_800D8FF4 + 0x4c4, 0x53434867, &nuScGfxThread, (char *) &D_800D8FF4 + -0x4, &currentScene, 100);
     osStartThread((char *) &D_800D8FF4 + 0x4c4);
 }
+

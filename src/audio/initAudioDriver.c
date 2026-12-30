@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     s32 base;
     s32 cur;
@@ -217,3 +217,4 @@ s32 initAudioDriver(AudioInitParams *params) {
     sndAllocating = 0;
     return 0;
 }
+

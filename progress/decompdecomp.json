@@ -1,7 +1,7 @@
 {
  "format": 3,
- "saved_at": 1798548630.615909,
- "revision": 2766,
+ "saved_at": 1798634613.354317,
+ "revision": 2769,
  "title": "SPACE INVADERS",
  "platform": "n64",
  "game": {
@@ -3855,7 +3855,8 @@
   "updateAlienDeath": {
    "vram": 2147608012,
    "matched_by": "manual-85ec3ae093ee4391",
-   "readable": true
+   "readable": true,
+   "build": "src/entities/aliens/updateAlienDeath.c"
   },
   "updateFormationEntity": {
    "vram": 2147608288,
@@ -8133,7 +8134,7 @@
    "vram": 2147861424,
    "matched_by": "autopilot",
    "readable": true,
-   "build": "src/main_0050C0/clearAlHandle.c"
+   "build": "src/audio/clearAlHandle.c"
   },
   "alSynAddPlayer": {
    "vram": 2147861440,
@@ -8864,7 +8865,7 @@
    "vram": 2147898112,
    "matched_by": "autopilot",
    "readable": true,
-   "build": "src/main_0050C0/filterAddSource.c"
+   "build": "src/audio/filterAddSource.c"
   },
   "alResamplePull": {
    "vram": 2147898160,
@@ -9063,8 +9064,7 @@
   "lldiv": {
    "vram": 2147912740,
    "matched_by": "autopilot",
-   "readable": true,
-   "build": "src/libc/lldiv.c"
+   "readable": true
   },
   "parseDecimalStringCallback": {
    "vram": 2147913056,
@@ -41519,6 +41519,7 @@
   "claimPoolSlot": "os/pfs",
   "classifySfxVoice": "audio",
   "clearActiveFlag": "gfx",
+  "clearAlHandle": "audio",
   "clearAlienGrid": "entities",
   "clearBurstParticleFlags": "effects",
   "clearByteFlag": "game",
@@ -41712,6 +41713,7 @@
   "explodeAlien": "entities",
   "extractAnglesFromMatrix": "gfx",
   "fillBytes": "libc",
+  "filterAddSource": "audio",
   "findAlienGridSlot": "entities/aliens",
   "findAlienHit": "entities",
   "findArchiveEntry": "os",
@@ -42742,7 +42744,7 @@
    "name": "_allocatePVoice",
    "vram": 2147850328,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -42830,7 +42832,7 @@
    "vram": 2147852688,
    "asm_code": "Verified SDK assembly; excluded from C matching.",
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": false,
     "alias_schema": 1,
@@ -42854,7 +42856,7 @@
    "name": "osCreatePiManager",
    "vram": 2147852848,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -42888,7 +42890,7 @@
    "name": "__osEPiRawStartDma",
    "vram": 2147853248,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -42913,7 +42915,7 @@
    "name": "osCartRomInit",
    "vram": 2147853904,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -42938,7 +42940,7 @@
    "name": "osAiSetFrequency",
    "vram": 2147855680,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -43059,7 +43061,7 @@
    "name": "alSndpNew",
    "vram": 2147857168,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43097,7 +43099,7 @@
    "name": "_sndpVoiceHandler",
    "vram": 2147857464,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43135,7 +43137,7 @@
    "name": "_handleEvent",
    "vram": 2147857596,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43173,7 +43175,7 @@
    "name": "alSndpAllocate",
    "vram": 2147858960,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43235,7 +43237,7 @@
    "name": "alSndpPlay",
    "vram": 2147859248,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43273,7 +43275,7 @@
    "name": "alSndpStop",
    "vram": 2147859344,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43335,7 +43337,7 @@
    "name": "alSndpSetPitch",
    "vram": 2147859456,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43397,7 +43399,7 @@
    "name": "alSndpSetVol",
    "vram": 2147859584,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43435,7 +43437,7 @@
    "name": "alSndpSetPan",
    "vram": 2147859664,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43473,7 +43475,7 @@
    "name": "alSndpSetFXMix",
    "vram": 2147859744,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43535,7 +43537,7 @@
    "name": "alSynFreeVoice",
    "vram": 2147861520,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -43573,7 +43575,7 @@
    "name": "alSynSetFXMix",
    "vram": 2147862304,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -43742,7 +43744,7 @@
    "name": "osSetEventMesg",
    "vram": 2147866512,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -43767,7 +43769,7 @@
    "name": "__osTimerServicesInit",
    "vram": 2147868976,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -43819,7 +43821,7 @@
    "name": "osGbpakInit",
    "vram": 2147872480,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -43844,7 +43846,7 @@
    "name": "osPfsAllocateFile",
    "vram": 2147873904,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -43869,7 +43871,7 @@
    "name": "__osPfsDeclearPage",
    "vram": 2147874684,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -43894,7 +43896,7 @@
    "name": "osPfsDeleteFile",
    "vram": 2147874976,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -43943,7 +43945,7 @@
    "name": "osPfsReadWriteFile",
    "vram": 2147875520,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -43968,7 +43970,7 @@
    "name": "osPfsFileState",
    "vram": 2147876608,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -43993,7 +43995,7 @@
    "name": "osPfsFindFile",
    "vram": 2147877024,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -44018,7 +44020,7 @@
    "name": "osPfsFreeBlocks",
    "vram": 2147878208,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -44043,7 +44045,7 @@
    "name": "osPfsInitPak",
    "vram": 2147878736,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -44068,7 +44070,7 @@
    "name": "__osPfsRequestOneChannel",
    "vram": 2147879792,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -44141,7 +44143,7 @@
    "name": "__osContRamRead",
    "vram": 2147882896,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -44166,7 +44168,7 @@
    "name": "__osContRamWrite",
    "vram": 2147883392,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -44202,7 +44204,7 @@
    "vram": 2147886412,
    "asm_code": "Verified SDK assembly; excluded from C matching.",
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": false,
     "alias_schema": 1,
@@ -44278,7 +44280,7 @@
    "vram": 2147887168,
    "asm_code": "Verified SDK assembly; excluded from C matching.",
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": false,
     "alias_schema": 1,
@@ -44373,7 +44375,7 @@
    "name": "alEvtqPostEvent",
    "vram": 2147897188,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -44411,7 +44413,7 @@
    "name": "alEvtqFlush",
    "vram": 2147897456,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "alias_schema": 1,
     "names": [
@@ -44613,7 +44615,7 @@
    "name": "_Printf",
    "vram": 2147903424,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -44776,7 +44778,7 @@
    "name": "osDestroyThread",
    "vram": 2147906784,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -44847,7 +44849,7 @@
    "name": "corrupted_init",
    "vram": 2147908592,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,
@@ -44872,7 +44874,7 @@
    "name": "_Ldtob",
    "vram": 2147909888,
    "verified_assembly": {
-    "verified": true,
+    "verified": false,
     "kind": "sdk",
     "from_c": true,
     "alias_schema": 1,

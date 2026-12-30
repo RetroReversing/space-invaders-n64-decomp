@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 heapEntryTop;
 extern u32 heapEnd;
 extern u32 heapHighWater;
@@ -100,3 +100,4 @@ done:
     memset(entry->ptr, 0, entry->size);
     return idx;
 }
+

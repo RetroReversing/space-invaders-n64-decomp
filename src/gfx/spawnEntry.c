@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern EntrySlot gEntryTable[];
 extern s32 gSpawnParam;
 extern u16 gSpawnType;
@@ -28,3 +28,4 @@ void *spawnEntry(void) {
     setObjScale(obj, scale);
     return obj;
 }
+

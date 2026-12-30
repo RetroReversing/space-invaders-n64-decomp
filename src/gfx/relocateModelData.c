@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Converts a loaded model's file offsets to pointers: the header pointers at +0xC, +0x10 and +0x14, then each part's first word relative to the base at +0x14. */ void relocateModelData(void *model) {
     u16 partCount;
     u8 *part;
@@ -17,3 +17,4 @@
         } while (partCount != 0);
     }
 }
+

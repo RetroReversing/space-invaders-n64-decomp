@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2 */
 void selectSndpVoice(s16);
 f32 alCents2Ratio(s32);
@@ -75,3 +75,4 @@ SndEntry *startSoundVoice(SoundRequest *request, s32 priority) {
     }
     return (SndEntry *)-1;
 }
+

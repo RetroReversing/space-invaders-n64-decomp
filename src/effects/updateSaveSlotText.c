@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setTextString(s32, char *);
 char *strcat(char *, char *);
 char *strcpy(char *, char *);
@@ -82,3 +82,4 @@ s32 updateSaveSlotText(void) {
     setTextString(slot3BottomText, slotLine2[3]);
     return 1;
 }
+

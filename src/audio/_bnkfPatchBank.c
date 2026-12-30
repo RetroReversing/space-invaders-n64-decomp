@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800048B4 in Donald Duck Goin' Qu (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800168C4 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to _bnkfPatchBank in PGA European Tour (local match library) (matched), with its names changed by decompdecomp */
@@ -55,3 +55,4 @@ void _bnkfPatchInst(s32, s32, s32);
     }
   }
 }
+

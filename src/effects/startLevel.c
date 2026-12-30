@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 u64 osGetTime(void);
 void osViBlack(u8);
 void osYieldThread(void);

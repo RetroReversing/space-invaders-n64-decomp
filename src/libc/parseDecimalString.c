@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* adapted from similar verified C in func_8008C4FC in XENAWARRIORPRINCESS (matched), with its names changed by decompdecomp */
 /* adapted from similar verified C in func_80015EFC in Donald Duck Goin' Qu (matched), with its names changed by decompdecomp */
 /* adapted from similar verified C in func_8005385C in RUGRATS IN PARIS (matched), with its names changed by decompdecomp */
@@ -36,3 +36,4 @@ extern char charClassTable[];
     }
     return value;
 }
+

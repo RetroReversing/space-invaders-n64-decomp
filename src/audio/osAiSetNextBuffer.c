@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80036600 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80016750 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80027130 in WORMS ARMAGEDDON (local match library) (matched), with its names changed by decompdecomp */
@@ -78,3 +78,4 @@ extern s32 D_A4500000;
     }
     return -1;
 }
+

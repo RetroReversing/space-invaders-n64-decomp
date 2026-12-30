@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct SpawnEffect {
     /* 0x00 */ u8 active;
     /* 0x01 */ u8 type;
@@ -843,3 +843,4 @@ extern s32 activeFlaggedEffectCount;
 
     return effect;
 }
+

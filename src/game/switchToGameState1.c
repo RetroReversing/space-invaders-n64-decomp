@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 startStageGameState(void);
 extern u8 changeGameState(void);
 extern s8 nextGameState;
@@ -11,3 +11,4 @@ extern s8 nextGameState;
     }
     return 1;
 }
+

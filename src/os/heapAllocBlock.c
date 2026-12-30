@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 heapReady;
 
 typedef struct Node {
@@ -58,3 +58,4 @@ void *allocFromFreeNode(Node *, u32);
     heapReportFailure(1);
     return NULL;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct { u32 f0; u32 f4; } Slot;
 extern const Slot textureSlotAddrs[];
 typedef struct { u32 w0; u32 w1; } Gfx;
@@ -17,3 +17,4 @@ void emitTextureSlotCmds(Gfx **dlPtr, s32 slot) {
     gfxCmd->w1 = textureSlotAddrs[slot].f0 - 0x80000000;
     *dlPtr = cmd;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 childSlotPeak;
 extern s32 childSlotData;
 extern u8 childSlotInUse[];
@@ -30,3 +30,4 @@ loop_1:
     }
     goto loop_1;
 }
+

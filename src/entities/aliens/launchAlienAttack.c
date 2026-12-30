@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *); /* matched callee */
 void enableObj(void *); /* matched callee */
 void updateFleetSlot(s32); /* matched callee */
@@ -195,3 +195,4 @@ extern Alien ***alienGrid;
     }
     return 0;
 }
+

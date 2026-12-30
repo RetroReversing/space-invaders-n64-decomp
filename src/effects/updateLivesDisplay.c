@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjXY(void *, u16, u16);
 void setTextString(s32, u8 *);
 char *strcpy(char *, const char *);
@@ -41,3 +41,4 @@ extern u8 soundsDisabled;
         }
     }
 }
+

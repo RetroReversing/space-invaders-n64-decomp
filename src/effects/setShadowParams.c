@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Maps a shadow type to a shadow shape index and mode, then stores them with the intensity in the object's shadow block. */ void setShadowParams(void *obj, s32 shadowType, s8 intensity) {
     s8 shapeIndex;
     s8 shapeMode;
@@ -61,3 +61,4 @@
     *(s8 *)(*(s32 *)((s8 *)obj + 8) + 5) = shapeMode;
     *(s8 *)(*(s32 *)((s8 *)obj + 8) + 6) = intensity;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8001C8C0 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800124C0 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8005E9E0 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
@@ -116,3 +116,4 @@ void __osRestoreInt(u32);
   __osActiveQueue = thread;
   __osRestoreInt(savedInt);
 }
+

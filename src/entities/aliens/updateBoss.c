@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u16 bossAttackMode;
 extern s16 bossSwayDir;
 extern s32 meterDisplayValue;
@@ -422,3 +422,4 @@ typedef struct {
     }
     return 0;
 }
+

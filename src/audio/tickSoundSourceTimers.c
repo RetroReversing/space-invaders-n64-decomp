@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 freeSoundVoice(s32, s32);
 extern u8 zsndSourceInitialized;
 extern u16 sndSources;
@@ -39,3 +39,4 @@ extern char D_800AF7C8[];
     }
     return 0;
 }
+

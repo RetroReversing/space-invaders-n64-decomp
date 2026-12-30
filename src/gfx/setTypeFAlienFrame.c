@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjSlotData(void *, s32, f32, f32);
 s32 sprintf(char *, const char *, ...);
 void setObjSlotWord(void *, s32, u16);
@@ -32,3 +32,4 @@ void setTypeFAlienFrame(void *obj, s32 mode, s32 frame) {
         }
     }
 }
+

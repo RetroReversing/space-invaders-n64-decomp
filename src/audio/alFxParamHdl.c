@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Per-voice effect parameter slot. Written by alFxParamHdl; field meanings are partly open. */
 typedef struct AlFxParam {
     s32 start;      /* 0x00: masked address, low 3 bits cleared */
@@ -71,3 +71,4 @@ s32 alFxParamHdl(AlFxBank *bank, s32 id, s32 *src) {
     }
     return 0;
 }
+

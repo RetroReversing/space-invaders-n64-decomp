@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern f64 vtxScaleX;
 extern f64 vtxScaleY;
 extern f64 vtxOffsetX;
@@ -18,3 +18,4 @@ void setScreenVtx(s32 x, s32 y, void *vtx) {
     (((ScreenVtx *) vtx)->x) = (f32) (((f64) (x & 0xFFFF) * vtxScaleX) + vtxOffsetX);
     (((ScreenVtx *) vtx)->y) = (f32) (((f64) (y & 0xFFFF) * vtxScaleY) + vtxOffsetY);
 }
+

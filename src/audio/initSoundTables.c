@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     s32 value;
     s32 soundId;
@@ -193,3 +193,4 @@ void initSoundTables(void) {
         *p-- = 0;
     }
 }
+

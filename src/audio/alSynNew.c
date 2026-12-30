@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80036CC0 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to osPfsDeleteFile in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800905A0 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -4372,3 +4372,4 @@ s32 func_8005982C(ALSynth *synth, s32 micros);
 
     drvr->heap = hp;
 }
+

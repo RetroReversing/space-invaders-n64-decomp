@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80037A24 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80067364 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800953F4 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -93,3 +93,4 @@ extern s32 alResampleParam;
     M2C_FIELD(resample, s32 *, 0x2C) = 0;
     M2C_FIELD(resample, f32 *, 0x18) = 1.0f;
 }
+

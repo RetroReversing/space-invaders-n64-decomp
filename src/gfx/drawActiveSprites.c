@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 queueSpriteDraw();
 extern char spriteObjPool[];
 extern u16 activeSpriteIdx[];
@@ -12,3 +12,4 @@ extern u16 activeSpriteCount;
         queueSpriteDraw(&spriteObjPool[activeSpriteIdx[listIdx] * 0x4C]);
     }
 }
+

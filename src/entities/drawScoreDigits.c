@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 stageSlotState;
 extern u8 soundsDisabled;
 extern s32 hudTextSlots;
@@ -40,3 +40,4 @@ s32 sprintf(char *, const char *, ...);
         value /= 10;
     } while (value != 0);
 }
+

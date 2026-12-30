@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[0x10];
     f32 unk10;
@@ -43,3 +43,4 @@ f32 sinAngle(s32);
         }
     }
 }
+

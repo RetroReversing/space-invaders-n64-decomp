@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* draft from the matched look-alike modeCmdSetVoiceParam (100% similar), tried by autopilot */
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
@@ -23,3 +23,4 @@ void setTextString(void *, s32); /* matched callee */
 /* Runs one mode-table text entry: passes the entry's text (field 4, dereferenced) and value (field 8) to setTextString. */ void runModeTextEntry(void *entry) {
     setTextString(*M2C_FIELD(entry, void ***, 4), *M2C_FIELD(entry, s32 **, 8));
 }
+

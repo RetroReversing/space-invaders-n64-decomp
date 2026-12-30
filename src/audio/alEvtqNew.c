@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8000F870 in Donald Duck Goin' Qu (local match library) (matched), with its names changed by decompdecomp */
 /* identical to alEvtqNew in PGA European Tour (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8006B6A0 in Monaco Grand Prix (local match library) (matched), with its names changed by decompdecomp */
@@ -56,3 +56,4 @@ char __repair_stack_padding[8];
         } while (i < count);
     }
 }
+

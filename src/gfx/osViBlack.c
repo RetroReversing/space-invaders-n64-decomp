@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80012440 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80091B10 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8001B560 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -114,3 +114,4 @@ extern u16 *viNextCtx;
     }
     __osRestoreInt(savedInt);
 }
+

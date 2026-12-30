@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80060240 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* adapted from similar verified C in alSynSetPitch in V-RALLY-PAL (matched), with its names changed by decompdecomp */
 typedef s32 AddrWord;
@@ -51,3 +51,4 @@ void alSynSetPitch(void *synth, void *voice, f32 pitch)
     }
   }
 }
+

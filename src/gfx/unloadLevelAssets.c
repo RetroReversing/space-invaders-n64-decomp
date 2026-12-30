@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setSpriteFlag(void *, s8); /* matched callee */
 void releaseLevelSlots(void);
 void emptyLevelHook(s32);
@@ -189,3 +189,4 @@ extern void *D_800E6964;
         }
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void soundCommand(s32, u32, s32, s32, s32);
 u8 areAllGroupsDone(void);
 extern u8 D_80070422;
@@ -72,3 +72,4 @@ extern s32 D_800E7748;
         soundCommand(0x3EC, 0, 0, 0, 0);
     }
 }
+

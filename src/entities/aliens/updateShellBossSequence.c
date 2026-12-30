@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 playSeqTrack(s32, s32, f32, s32);
 void queueSpriteRelease(s32);
 extern s32 shellBossPhaseCount;
@@ -48,3 +48,4 @@ void updateShellBossSequence(Obj *obj) {
         playSeqTrack(track, shellBossTracks[obj->phase], 0.0f, 2);
     }
 }
+

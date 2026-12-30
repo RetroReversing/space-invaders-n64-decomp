@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     /* 0x00 */ u16 unk00;
     /* 0x02 */ u16 unk02;
@@ -128,3 +128,4 @@ s32 loadGameDat(void) {
     }
     return 1;
 }
+

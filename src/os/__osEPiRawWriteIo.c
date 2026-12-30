@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 piDomainCache[];
 extern s32 D_A0000000;
 /* Writes one word to a PI device address. Waits for any pending PI DMA to finish, then reprograms

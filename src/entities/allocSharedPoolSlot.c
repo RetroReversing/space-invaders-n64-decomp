@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 unk0;
     u8 unk1;
@@ -36,3 +36,4 @@ extern Struct800ACC30 objectPool[0x1F];
     slot->unk0 = 0;
     return slot;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -23,3 +23,4 @@ M2C_UNK loadTextureBlock(s32, M2C_UNK, M2C_UNK);       /* extern */
 /* Mode-table command 0x02: loads the texture block whose asset ID is stored at entry+4, drawn at (16, 16). */ /* Mode-table command 0x02: loads the 16x16 texture block whose asset ID is stored at entry+4. */ void modeCmdLoadTextureBlock(void *entry) {
     loadTextureBlock(M2C_FIELD(entry, s32 *, 4), 0x10, 0x10);
 }
+

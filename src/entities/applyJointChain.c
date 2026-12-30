@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void rotatePointXY(void *, s16);
 void rotateVecY(void *, s16);
 void rotateVecZ(void *, s16);
@@ -80,3 +80,4 @@ typedef struct {
         jointIndex = joint->parent;
     } while (jointIndex != 0xFF);
 }
+

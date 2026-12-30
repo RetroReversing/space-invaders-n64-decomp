@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 textDash[];
 typedef struct { s32 *unk0; u8 **unk4; s32 unk8; } UnkEntry;
 void setTextString(s32, u8 *);
@@ -34,3 +34,4 @@ void copyRecordText(s32, u8 *);
         setTextString(v0, sp18);
     }
 }
+

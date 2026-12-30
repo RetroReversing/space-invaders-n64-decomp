@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     f32 m[4][3];
 } Mtx4x3;
@@ -68,3 +68,4 @@ extern Mtx4x3 viewMatrix;
     func_80059D40(viewMat, D_8009D728, viewProjMat);
     func_80059BE0(viewProjMat, mtx44Pool + 0xC0);
 }
+

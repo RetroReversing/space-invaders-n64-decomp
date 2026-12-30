@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to appendString in Ready to Rumble (matched), with its names changed by decompdecomp */
 /* identical to func_800A0980 in READY 2 RUMBLE (matched), with its names changed by decompdecomp */
 /* identical to func_800A8520 in RAZOR FREESTYLE (matched), with its names changed by decompdecomp */

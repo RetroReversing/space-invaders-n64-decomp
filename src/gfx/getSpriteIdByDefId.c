@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 name[0x20];
     u16 id;
@@ -20,3 +20,4 @@ s16 getSpriteIdByDefId(s16 defId) {
     }
     return findSpriteId(spriteDefTable[i].name);
 }
+

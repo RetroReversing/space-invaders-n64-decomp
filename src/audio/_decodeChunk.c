@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8003878C in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80067E7C in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80095F0C in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -8010,3 +8010,4 @@ func_80056F70(void *filter, s32 paramID, void *param);
 
     return cmd;
 }
+

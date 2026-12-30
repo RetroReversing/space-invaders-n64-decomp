@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u32 flags;
     u32 pad4;
@@ -43,3 +43,4 @@ s32 findNearestPlayerX(f32 posX, PlayerSlot **outPlayer) {
     }
     return bestDir;
 }
+

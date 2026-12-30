@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 memset(void *dst, s32 c, u32 n);
 extern s32 spriteSlotCount;
 extern char spriteSlotPool[];
@@ -28,3 +28,4 @@ void *allocSpriteSlot(void) {
     *(f32 *)((s8 *)slot + 0x14) = 1.0f;
     return slot;
 }
+

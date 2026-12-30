@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef s32 M2C_UNK;
 M2C_UNK sendSyncRequest(u8);
 s32 checkPadStickEdge(s32, s32, s32);

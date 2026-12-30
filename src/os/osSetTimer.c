@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80026FA0 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8002B240 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80066860 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
@@ -107,3 +107,4 @@ extern void __osSetTimerIntr(OSTime);
 
     return 0;
 }
+

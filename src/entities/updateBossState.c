@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 void spawnBombEffect(void *);
 void setEffectPosition(void *, f32, f32, f32);
@@ -187,3 +187,4 @@ typedef struct {
     setObjPosition(boss->m0, &boss->m28);
     soundCommand(0xFA1, &boss->m28, 0, 0, 0);
 }
+

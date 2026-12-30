@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[0x46];
     u8 unk46;
@@ -16,3 +16,4 @@ extern u16 activeSpriteCount;
         activeSpriteIdx[activeSpriteCount++] = (s16)(obj - spriteObjPool);
     }
 }
+

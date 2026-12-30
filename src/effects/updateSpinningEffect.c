@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 void setObjRotation(void *, void *);
 void enableObj(void *);
@@ -27,3 +27,4 @@ extern f32 effectRotZ;
     effectRotZ = *(f32 *)((s8 *)obj + 0x50) - 16384.0f;
     setObjRotation(*(void **)((s8 *)obj + 0x104), effectRot);
 }
+

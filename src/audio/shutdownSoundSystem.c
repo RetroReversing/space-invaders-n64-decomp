@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 soundInitState;
 extern u8 beatTrackHandle;
 /* Shuts the sound system down: plays the shutdown sound if sound was up, releases and frees the beat track, unloads

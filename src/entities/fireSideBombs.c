@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct Obj {
     u8 pad0[0x4];
     f32 x;
@@ -65,3 +65,4 @@ extern s32 onBombHitEvent;
     }
     soundCommand(0xBC2, 0, 0, 0, 0);
 }
+

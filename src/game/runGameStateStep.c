@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 runMainGameFrame(void);
 s32 changeGameState(void);
 s32 updateModeOrPakCheck(void);
@@ -34,3 +34,4 @@ extern u8 gGameStateChangePending;
     }
     return 1;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80021AB0 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800581C0 in PAPERBOY (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80039280 in NASCAR 99 (local match library) (matched), with its names changed by decompdecomp */

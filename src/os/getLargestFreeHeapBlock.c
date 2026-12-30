@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u16 *heapStart;
 
 /* Walks the heap block list from heapStart until the end marker and returns the size of the largest free block. */ u32 getLargestFreeHeapBlock(void) {
@@ -24,3 +24,4 @@ extern u16 *heapStart;
     }
     return largest;
 }
+

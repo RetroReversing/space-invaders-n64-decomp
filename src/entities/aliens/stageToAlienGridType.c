@@ -1,5 +1,5 @@
-#include "common_local_source_1047972020710.h"
-
+#include "decompdecomp_sync_b5d26550af6ed14494f2.h"
+#line 1 "func.c"
 /* Maps a stage number (1-10) to the alien grid type id used by the stage's formation. Unlisted stages map to 0. */
 s32 stageToAlienGridType(s32 stage) {
     switch (stage) {
@@ -26,3 +26,4 @@ s32 stageToAlienGridType(s32 stage) {
         return 0;
     }
 }
+

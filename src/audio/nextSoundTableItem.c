@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 D_800AC8B0;
 extern s32 D_800AC8B4;
 
@@ -23,3 +23,4 @@ extern s32 D_800AC8B4;
     *(s32 **)((s8 *)cursor + 0x10) = src;
     return item;
 }
+

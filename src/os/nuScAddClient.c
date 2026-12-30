@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8007AC58 in RALLY CHALLENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800FB428 in HARVESTMOON64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to nuScAddClient in PENNY RACERS (local match library) (matched), with its names changed by decompdecomp */
@@ -21,3 +21,4 @@ s32 setInterruptsEnabled();
     *listHead = entry;
     setInterruptsEnabled(prevIntState, listHead);
 }
+

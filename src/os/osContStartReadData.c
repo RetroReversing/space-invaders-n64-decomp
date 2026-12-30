@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80017CE0 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to osContStartReadData in POLARISSNOCROSS (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800619A0 in PAPER MARIO (local match library) (matched), with its names changed by decompdecomp */
@@ -81,3 +81,4 @@ s32 __osSiRawStartDma(s32, void *);
     releasePiAccess();
     return dmaResult;
 }
+

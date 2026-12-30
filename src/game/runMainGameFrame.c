@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern unsigned char D_80070433;
 extern unsigned char D_8007047A;
 extern unsigned char D_80070479;
@@ -924,3 +924,5 @@ block_180:
     }
     return 0;
 }
+
+

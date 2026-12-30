@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct NoteEvent {
     /* 0x00 */ u8 pad0[0xC];
     /* 0x0C */ u32 delta;
@@ -38,3 +38,4 @@ typedef struct Seq {
         node->delta -= event->delta;
     }
 }
+

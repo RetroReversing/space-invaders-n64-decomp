@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void alClose(s32 *arg0);
 s32 freeSoundVoice(s32 *arg0, s32 arg1);
 extern s8 audioEnabled;
@@ -23,3 +23,4 @@ extern s32 D_800E6F00;
     alClose(&D_800E6F00);
     audioEnabled = 0;
 }
+

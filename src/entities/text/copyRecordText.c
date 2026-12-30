@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -23,3 +23,4 @@ M2C_UNK strcpy(M2C_UNK, s32);                /* extern */
 /* Copies the text stored at offset 0x14 of a record into dest. */ void copyRecordText(s32 record, M2C_UNK dest) {
     strcpy(dest, record + 0x14);
 }
+

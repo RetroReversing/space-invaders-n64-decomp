@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* draft from the matched look-alike getBankTrackEntry (100% similar), tried by autopilot */
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
@@ -24,3 +24,4 @@ extern M2C_UNK soundBankSlots;
 /* Returns entry entryIndex from the 32-bit table that a sound bank slot points to at +0x34. */ s32 getBankTableEntry(s32 bankIndex, s32 entryIndex) {
     return *(s32 *)((entryIndex * 4) + M2C_FIELD(*((M2C_UNK *)((s8 *)&soundBankSlots + ((bankIndex & 0xFFFF) * 0x10))), s32 *, 52));
 }
+

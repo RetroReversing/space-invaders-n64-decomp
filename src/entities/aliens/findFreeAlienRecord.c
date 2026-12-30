@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 *alienRecordTable;
 
 /* Returns the first free alienRecordTable entry (active flag 0), or NULL if all 55 are in use. */ u8 *findFreeAlienRecord(void) {
@@ -13,3 +13,4 @@ extern u8 *alienRecordTable;
     }
     return NULL;
 }
+

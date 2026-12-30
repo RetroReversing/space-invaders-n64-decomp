@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u16 unk0;
     u16 unk2;
@@ -120,3 +120,4 @@ void loadTextureBlock(s32 assetId, s16 x, s16 y) {
         buildTextureBlockDisplayList(&dlPtr, blockTexSlots, x, y);
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 smokeTrailSlots[];
 
 /* Returns the first smoke trail slot whose active byte is clear (10 slots of 0xC bytes), or NULL when all are in use. */ u8 *allocSmokeTrailSlot(void) {
@@ -22,3 +22,4 @@ loop_1:
     }
     return slot;
 }
+

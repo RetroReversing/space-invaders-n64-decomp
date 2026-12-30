@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800FD900 in HARVESTMOON64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to nuSiCallBackRemove in PENNY RACERS (local match library) (matched), with its names changed by decompdecomp */
 s32 setInterruptsEnabled(s32);
@@ -27,3 +27,4 @@ extern void *scClientList;
         node = ((void **)node)[0];
     }
 }
+

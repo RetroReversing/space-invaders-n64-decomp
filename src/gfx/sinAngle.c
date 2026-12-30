@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern f32 sinTable[];
 
 /* Returns sin of a 16-bit angle (0x10000 = full turn) using a quarter-wave lookup table. */ f32 sinAngle(u16 angle) {
@@ -13,3 +13,4 @@ extern f32 sinTable[];
         return -sinTable[(0x10000U - angle) >> 3];
     }
 }
+

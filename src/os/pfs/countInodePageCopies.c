@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80024018 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800180F8 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8006BB14 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
@@ -160,3 +160,4 @@ s32 __osPfsRWInode(OSPfs *pfs, __OSInode *inode, u8 flag, u8 bank);
     }
     return hits;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Applies a power curve (linear, square or cubic by curveType) to a color channel value, offset by bias, and clamps the result to 0xFF. */ u16 applyColorCurve(u16 value, u16 curveType, s16 bias) {
     u32 numerator;
     u32 denominator;
@@ -26,3 +26,4 @@
     }
     return result;
 }
+

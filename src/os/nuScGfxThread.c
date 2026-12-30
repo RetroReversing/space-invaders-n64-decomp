@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 waitForTaskIdle();
 s32 setInterruptsEnabled();
 s32 osRecvMesg();
@@ -48,3 +48,4 @@ loop_1:
         goto loop_1;
     } while (0);
 }
+

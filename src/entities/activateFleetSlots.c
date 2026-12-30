@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     /* 0x00 */ u8 active;
     /* 0x01 */ u8 pad01[0x1F];
@@ -34,3 +34,4 @@ extern Entry fleetSlots[4];
         }
     }
 }
+

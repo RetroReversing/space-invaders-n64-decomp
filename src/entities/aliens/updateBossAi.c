@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 void disableObj(void *);
 s32 countEffectsLeft(void);
@@ -419,3 +419,4 @@ typedef struct {
     D_800B5AE8 = (*(f32 *)((s8 *)*(void **)((s8 *)boss + 16) + 0x10)) - (*(f32 *)((s8 *)*(void **)((s8 *)boss + 0) + 0x10));
     return 0;
 }
+

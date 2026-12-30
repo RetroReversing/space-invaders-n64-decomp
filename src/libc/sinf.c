@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8001C780 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8008FE20 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80019430 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -3570,3 +3570,4 @@ sinf(float angle)
 
     return (zero.f);
 }
+

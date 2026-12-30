@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -23,3 +23,4 @@ extern M2C_UNK soundBankSlots;
 /* Returns the 32-bit word at offset 0x30 from the start of sound bank slot index slot (16-byte stride in soundBankSlots). */ s32 getSoundSlotWord30(s32 slot) {
     return M2C_FIELD(*((M2C_UNK *)((s8 *)&soundBankSlots + ((slot & 0xFFFF) * 0x10))), s32 *, 0x30);
 }
+

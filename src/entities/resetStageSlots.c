@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -59,3 +59,4 @@ M2C_UNK clearHudGroup(M2C_UNK);                     /* extern */
     clearHudGroup(lastId);
     setStageSlot(M2C_FIELD(state, s32 *, 0x28), (s32) M2C_FIELD(state, u8 *, 0x87), (s32) M2C_FIELD(state, u8 *, 0x86));
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 redLut[];
 extern u8 greenLut[];
 extern u8 blueLut[];
@@ -13,3 +13,4 @@ extern u8 blueLut[];
     }
     *out = (redLut[r] >= 0x10 ? ((redLut[r] - 8) << 8) & 0xF800 : (redLut[r] >> 3) << 11) | (greenLut[g] >= 0x10 ? ((greenLut[g] - 8) << 3) & 0x7C0 : (greenLut[g] >> 3) << 6) | (blueLut[b] >= 0x10 ? ((blueLut[b] - 8) >> 2) & 0x3E : (blueLut[b] >> 3) << 1) | (a >> 7);
 }
+

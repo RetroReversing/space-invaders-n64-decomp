@@ -11901,9 +11901,9 @@
       "target_path": "build/asm/nonmatchings/main_0050C0/clearAlHandle.o",
       "metadata": {
         "complete": true,
-        "source_path": "src/main_0050C0/clearAlHandle.c"
+        "source_path": "src/audio/clearAlHandle.c"
       },
-      "base_path": "build/src/main_0050C0/clearAlHandle.o"
+      "base_path": "build/src/audio/clearAlHandle.o"
     },
     {
       "name": "main_0050C0/alSynAddPlayer",
@@ -13167,9 +13167,9 @@
       "target_path": "build/asm/nonmatchings/main_0050C0/filterAddSource.o",
       "metadata": {
         "complete": true,
-        "source_path": "src/main_0050C0/filterAddSource.c"
+        "source_path": "src/audio/filterAddSource.c"
       },
-      "base_path": "build/src/main_0050C0/filterAddSource.o"
+      "base_path": "build/src/audio/filterAddSource.o"
     },
     {
       "name": "main_0050C0/alResamplePull",

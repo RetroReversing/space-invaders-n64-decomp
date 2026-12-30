@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     f32 x;
     f32 y;
@@ -75,3 +75,4 @@ s32 atan2Angle(f32, f32);
         setObjRotation(partsCopy.parts[i], &rotation);
     }
 }
+

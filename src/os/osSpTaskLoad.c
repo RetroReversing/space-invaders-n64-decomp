@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80012A80 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80091520 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80019DA0 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -149,3 +149,4 @@ s32 __osSpDeviceBusy(void);
     do {
     } while (__osSpRawStartDma(1, 0x04001000, (void *)task->boot, task->bootSize) == -1);
 }
+

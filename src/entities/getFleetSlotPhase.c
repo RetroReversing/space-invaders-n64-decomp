@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern char fleetSlots[];
 
 /* Returns the phase of a fleet slot: 0 if its field at 0x78 is set, 1 if the field at 0x70 is set, otherwise 2; returns 0xFF for an unused or out-of-range slot. */ s32 getFleetSlotPhase(s32 slot) {
@@ -16,3 +16,4 @@ extern char fleetSlots[];
     }
     return 2;
 }
+

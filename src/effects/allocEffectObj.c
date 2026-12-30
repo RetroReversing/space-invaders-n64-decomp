@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     void *unk0;
     s16 unk4;
@@ -33,3 +33,4 @@ void setObjScale(void *, f32 *);
     setObjScale(obj, sp10);
     return obj;
 }
+

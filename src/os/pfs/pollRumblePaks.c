@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct OSMesgQueue_s OSMesgQueue;
 typedef void *OSMesg;
 typedef struct { int status; OSMesgQueue *queue; int channel; } OSPfs;
@@ -66,3 +66,4 @@ extern OSMesgQueue pfsMesgQueue;
     }
     osSendMesg(*(OSMesgQueue_2 **)((s8 *)arg0 + 8), NULL, 0);
 }
+

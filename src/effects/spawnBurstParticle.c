@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u16 *vtxIndexTable;
 
 /* Initializes one burst particle at the given position: copies the 0xFF-terminated frame sequence into it and sets its lifetime state. */

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80028640 in WORMS ARMAGEDDON (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8008C7C0 in ROAD RASH 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to alEnvmixerPull in NBA LIVE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -1906,3 +1906,4 @@ static f32 scaleVolumeSteps(f32 ivol, s32 samples, s16 ratem, u16 ratel);
         mixer->delta = mixer->segEnd;
     return cmdPtr;
 }
+

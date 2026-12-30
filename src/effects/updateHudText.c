@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 textFontAlt;
 extern u8 soundsDisabled;
 extern s32 D_800E43B0;
@@ -59,3 +59,4 @@ void updateHudText(s32 index) {
         }
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern void setFleetField4(s32, s32);
 extern void setFleetSlotStep(s32, s32, s32);
 extern void setFleetLimits(s32, s32, s32);
@@ -344,3 +344,4 @@ extern s32 D_800E5E70;
     updateMarchSound();
     return 1;
 }
+

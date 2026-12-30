@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef void *OSMesg;
 typedef struct OSThread_s OSThread;
 struct OSThread_s { struct OSThread_s *next; s32 priority; struct OSThread_s **queue; struct OSThread_s *tlnext; u16 state; };
@@ -69,3 +69,4 @@ typedef struct {
     osSendMesg((OSMesgQueue *) ioMesgQueue, freeLoadRequest, 1);
     freeLoadRequest = (((Rec_func_80003724_D_8009E610 *) freeLoadRequest)->m0);
 }
+

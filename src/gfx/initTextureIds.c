@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 loadMaterialTextures(void);
 extern s16 D_800E4C50;
 extern s16 D_800E4C46;
@@ -26,3 +26,4 @@ extern s16 D_800B5898;
     D_800D8FD8 = 0x132;
     D_800B5898 = 0x136;
 }
+

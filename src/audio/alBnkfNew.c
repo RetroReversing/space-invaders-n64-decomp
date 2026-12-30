@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern void _bnkfPatchBank(void *, u32, s32);
 
 typedef struct { s16 revision; s16 count; u32 banks[1]; } BFile;
@@ -23,3 +23,4 @@ void alBnkfNew(BFile *bankFile, s32 patchArg) {
         }
     }
 }
+

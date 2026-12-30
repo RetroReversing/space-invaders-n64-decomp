@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -115,3 +115,4 @@ extern s32 D_800B0088;
     setSlotBuffer(D_800AFD2A.unk34, D_800B0088, 0x90);
     setSlotBuffer(D_800AFD2A.unk36, D_800B0088, 0xA0);
 }
+

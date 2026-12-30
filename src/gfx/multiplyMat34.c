@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Multiplies the 3x4 matrix dst by src in place: dst = dst * src, with the translation in row 3. */
 void multiplyMat34(f32 *dst, f32 *src) {
     f32 m00 = dst[0];
@@ -28,3 +28,4 @@ void multiplyMat34(f32 *dst, f32 *src) {
     dst[10] = m31 + m01 * src[9] + m11 * src[10] + m21 * src[11];
     dst[11] = m32 + m02 * src[9] + m12 * src[10] + m22 * src[11];
 }
+

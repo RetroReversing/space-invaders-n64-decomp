@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 void setObjRotation(void *, void *);
 f32 sinAngle(s16);
@@ -42,3 +42,4 @@ s32 atan2Angle(f32, f32);
     setObjRotation(*(void **)obj, rotVec);
     setObjPosition(*(void **)obj, (s8 *)obj + 0x28);
 }
+

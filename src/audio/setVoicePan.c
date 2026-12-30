@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void selectSndpVoice(s16);
 void alSndpSetPan(void *, u8);
 extern volatile u8 sndAllocating;
@@ -18,3 +18,4 @@ s32 setVoicePan(SndVoice *voice, s8 pan) {
     sndAllocating--;
     return 0;
 }
+

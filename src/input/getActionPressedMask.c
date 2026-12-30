@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 checkPadStickEdge(s32, s32, s32);
 extern u8 D_8006DF0C;
 
@@ -34,3 +34,4 @@ s32 getActionPressedMask(u8 player, u8 action) {
     }
     return pressedMask;
 }
+

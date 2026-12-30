@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80069A44 in South Park Rally (matched), with its names changed by decompdecomp */
 /* identical to func_800987B4 in SHADOWGATE64 (matched), with its names changed by decompdecomp */
 /* identical to func_800805E4 in SNOWBOARD KIDS2 (matched), with its names changed by decompdecomp */
@@ -75,3 +75,4 @@ extern M2C_UNK piAccessQueue;
     }
     osRecvMesg(&piAccessQueue, &msg, 1);
 }
+

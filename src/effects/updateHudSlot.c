@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern void setSlotPosition(s32 arg0, s32 arg1, s32 arg2);
 extern void setTextString(s32 arg0, s32 arg1);
 extern s8 hudSlot5Dirty;

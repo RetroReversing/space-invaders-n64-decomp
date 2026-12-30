@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct GfxTask {
     struct GfxTask *next;   /* 0x00 */
     u8 pad04[0x0C];         /* 0x04 */
@@ -81,3 +81,4 @@ extern GfxTask *D_8009E5B0;
     freeLoadRequest = gfxTaskPool;
     D_8009E5B0 = gfxTaskPool;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern char D_8006DF10[];
 extern char D_8006DF12[];
 extern char D_8006DF14[];
@@ -20,3 +20,4 @@ void queuePfsRequest(s32 channel, s32 unused, s16 value16, s32 value32, u16 flag
         *(s8 *)(D_8006DF12 + (channel * 16)) = 0;
     }
 }
+

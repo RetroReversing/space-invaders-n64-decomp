@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[4];
     s32 *target;
@@ -21,3 +21,4 @@ void applyEntryRect(EntryRect *entry) {
 
     setObjectRect(obj, entry->x0, entry->y0, entry->x1, entry->y1);
 }
+

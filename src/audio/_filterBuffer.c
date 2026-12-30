@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8003A570 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80069C70 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80097DBC in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -90,3 +90,4 @@ s32 osVirtualToPhysical();
     *((s32 *) ((char *) filter + 0x2C)) = 0;
     return next;
 }
+

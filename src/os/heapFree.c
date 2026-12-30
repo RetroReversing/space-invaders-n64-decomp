@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct MemBlock {
     u16 flags;
     u16 unk2;
@@ -40,3 +40,4 @@ void heapFree(void *ptr) {
         block = nextBlock;
     }
 }
+

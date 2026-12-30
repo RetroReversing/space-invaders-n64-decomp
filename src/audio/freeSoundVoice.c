@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void selectSndpVoice(s16);
 void alSndpDeallocate(void *, s16);
 s32 alSndpGetState(void *);
@@ -28,3 +28,4 @@ typedef struct {
     sndAllocating--;
     return 0;
 }
+

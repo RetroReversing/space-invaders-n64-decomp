@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *); /* matched callee */
 extern s32 fleetCenterCol;
 extern s32 fleetCenterRow;
@@ -111,3 +111,4 @@ void updateFormationMotion(FormationGroup *group) {
         }
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 D_800E68E4;
 u32 randomU32(void);
 void notifyAlienAttack(u8 arg0, void *arg1);

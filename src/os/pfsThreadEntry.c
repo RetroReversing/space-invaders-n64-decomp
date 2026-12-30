@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* fitted from the matched look-alike nuSiMgrThread in PENNY RACERS (97% similar) by autopilot */
 extern void nuScAddClient(void *, void *, int);
 extern void osCreateMesgQueue(void *, void *, int);
@@ -29,3 +29,4 @@ void pfsThreadEntry(void) {
         }
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjectRect();
 s32 updateHiScoreHighlight();
 extern s32 hiScoreRow;
@@ -24,3 +24,4 @@ extern void *hiScoreHighlight;
     setObjectRect(hiScoreHighlight, (colOffset + 0x1E5) & 0xFFFF, (rowOffset + 0x112) & 0xFFFE, (colOffset + 0x202) & 0xFFFE, (u16) ((rowOffset + 0x126) & 0xFFFF));
     updateHiScoreHighlight();
 }
+

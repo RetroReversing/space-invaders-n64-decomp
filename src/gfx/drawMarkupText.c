@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 key;
     u8 w;
@@ -177,3 +177,4 @@ void drawMarkupText(MarkupText *markup) {
         }
     }
 }
+

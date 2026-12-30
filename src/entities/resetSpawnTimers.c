@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* fitted from the matched look-alike func_80139B90_packed_overlay_EE2870 in Monaco Grand Prix (82% similar) by autopilot */
 /* adapted from similar verified C in func_80143A78_packed_overlay_EE2870 in Monaco Grand Prix (matched), with its names changed by decompdecomp */
 typedef struct {
@@ -26,3 +26,4 @@ void resetSpawnTimers(void) {
         smokeTrailSlots[idx].unk8 = 0;
     }
 }
+

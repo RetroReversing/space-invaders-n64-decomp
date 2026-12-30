@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void nuPiInit(void);
 void setNuScEventHook(s32);
 void osSetThreadPri(void *, s32);
@@ -41,3 +41,4 @@ void bootGameThreads(void) {
     while (1) {
     }
 }
+

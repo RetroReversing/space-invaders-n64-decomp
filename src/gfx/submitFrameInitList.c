@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 queueLoadRequest(void *start, s32 len, s32 arg2, s32 arg3);
 extern s32 dlBufferIndex;
 extern s32 framebufferAddr;
@@ -39,3 +39,4 @@ void submitFrameInitList(void) {
     queueLoadRequest(start, (unsigned int)glistp - (unsigned int)start, 1, 1);
     dlBufferIndex ^= 1;
 }
+

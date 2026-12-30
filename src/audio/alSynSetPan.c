@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void *__allocParam();
 
 /* Queues a pan change for a voice. If the voice has a handler and a parameter block can be

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800247C4 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80026D04 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80063320 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
@@ -106,3 +106,4 @@ extern M2C_UNK __osPfsPifRam;
         M2C_FIELD(info, u8 *, 2) = __repair_channel.bytes[5];
     }
 }
+

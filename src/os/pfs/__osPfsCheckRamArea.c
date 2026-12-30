@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Checks that the controller pak's RAM area at pfs (channel in [1], address in [2]) works: saves the 32 bytes there,
  * writes the pattern 31..0, reads it back and compares. Restores the saved bytes on success. Returns 0xB if the
  * pattern does not read back, otherwise the error code of the failing step (0 when all succeeded). */

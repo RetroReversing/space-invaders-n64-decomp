@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setQuadReady(u8 *);
 void setQuadColor(void *, s32);
 void storeQuadVtx(void *, s32, void *);
@@ -30,3 +30,4 @@ void buildMeterQuad(void *quad, s32 color, u16 x0, u16 y0, u16 x1, u16 y1, u8 th
     setQuadColor((void *) quad, color);
     setQuadReady((u8 *) quad);
 }
+

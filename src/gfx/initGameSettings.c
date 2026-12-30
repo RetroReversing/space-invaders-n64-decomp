@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 void enableObj(void *);
 void disableObj(void *);
@@ -155,3 +155,4 @@ extern s32 D_800E4554;
     D_800B5A9C = 225.0f;
     D_800B5AA0 = 100.0f;
 }
+

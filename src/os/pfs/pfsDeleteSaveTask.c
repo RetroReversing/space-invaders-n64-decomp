@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     s32 f0;
     u8 pad[0x2C];
@@ -36,3 +36,4 @@ extern Slot_800C2560 pfsChannelResult[];
     }
     osSendMesg(*(s32 *)((u8 *)msg + 8), 0, 0);
 }
+

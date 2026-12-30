@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void transformPointByMatrix(void *, void *, void *);
 void *allocDrawRecord(void);
 s16 isInsideViewVolume(f32 *, f32);
@@ -92,3 +92,4 @@ extern s32 viewMatrix;
         *(void **)((s8 *)record + 0x48) = (s8 *)*(void **)((s8 *)obj + 0x3C) + 0x60;
     }
 }
+

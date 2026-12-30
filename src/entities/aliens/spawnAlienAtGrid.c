@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 void enableObj(void *);
 void setObjField0F4(void *, s32);
@@ -578,3 +578,4 @@ extern s32 alienNoopCallback;
     D_800E68E4++;
     return 1;
 }
+

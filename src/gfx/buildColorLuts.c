@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s8 applyColorCurve(u16, u16, s16);
 extern char redLut[];
 extern char greenLut[];
@@ -14,3 +14,4 @@ extern char blueLut[];
         blueLut[v] = applyColorCurve(v, bluePower, blueGain);
     }
 }
+

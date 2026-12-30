@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 void spawnBombExplosion(void *);
 void spawnStageHitEffect(void *);
@@ -133,3 +133,4 @@ extern u8 D_800B5AAC;
     setObjPosition(M2C_FIELD(boss, void **, 0), temp_s0);
     soundCommand(0xFA1, temp_s0, 0, 0, 0);
 }
+

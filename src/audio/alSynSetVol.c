@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800602D0 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80091020 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80017730 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -64,3 +64,4 @@ s32 _timeToSamples(void *, s32, s32);
         }
     }
 }
+

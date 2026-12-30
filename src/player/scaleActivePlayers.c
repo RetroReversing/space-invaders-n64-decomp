@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void resetObjScale(void *);
 extern f32 D_800B4D8C;
 extern s32 D_800D65B8;
@@ -27,3 +27,4 @@ extern Entry_80045B34 gPlayers[4];
         }
     }
 }
+

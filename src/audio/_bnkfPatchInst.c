@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80004960 in Donald Duck Goin' Qu (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80016970 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to _bnkfPatchInst in PGA European Tour (local match library) (matched), with its names changed by decompdecomp */
@@ -61,3 +61,4 @@ if (soundIndex < M2C_FIELD(inst, s16 *, 0xE)) goto __repair_rows;
         }
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjectPosition(void *, s16, s16);
 void setObjectKind(void *, s16);
 void setDigitSlotGlyph(void *, s16);
@@ -58,3 +58,4 @@ typedef struct {
     }
     return obj;
 }
+

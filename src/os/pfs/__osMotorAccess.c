@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800232A0 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80015D80 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80092770 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -118,3 +118,4 @@ static OSPifRam __MotorDataBuf[4] __attribute__((aligned(8)));
 
     return result;
 }
+

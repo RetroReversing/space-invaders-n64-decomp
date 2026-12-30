@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8003982C in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80096E44 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800218CC in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -95,3 +95,4 @@ loop_3:
     }
     return volume * result;
 }
+

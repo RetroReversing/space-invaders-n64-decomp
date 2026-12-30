@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 initArchiveSlot(void *); /* matched callee */
 void setObjAngleAndMirror(s16, s8); /* matched callee */
 s32 getInitialSpriteOffset(void); /* matched callee */
@@ -140,3 +140,4 @@ extern s32 D_800E5CAC;
     __shared_return_0:
     return 0;
 }
+

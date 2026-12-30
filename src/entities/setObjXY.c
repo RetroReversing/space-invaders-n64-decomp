@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
 typedef s32 M2C_UNK;
@@ -22,3 +22,4 @@ void setObjXY(void *obj, s16 x, s16 y) {
     M2C_FIELD(obj, s16 *, 0x10) = x;
     M2C_FIELD(obj, s16 *, 0x12) = y;
 }
+

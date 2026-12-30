@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8001AD20 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80066C10 in PAPER MARIO (local match library) (matched), with its names changed by decompdecomp */
 /* identical to viMgrMain in MarioTennis (local match library) (matched), with its names changed by decompdecomp */
@@ -93,3 +93,4 @@ void *getViLastCtx(void); void __osViSwapContext(void); u32 osGetCount(void); vo
  __osViIntrCount++;if(firstFrame){firstFrame=0;counter=osGetCount();__osCurrentTime=counter;}
  counter=__osBaseCounter;__osBaseCounter=osGetCount();counter=__osBaseCounter-counter;__osCurrentTime+=counter;break;
  case 14:__osTimerInterrupt();break;}}}
+

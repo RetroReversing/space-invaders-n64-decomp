@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 void setObjRotation(void *, void *);
 void enableObj(void *);
@@ -33,3 +33,4 @@ typedef struct {
     effect->unk64[2] += 546.0f;
     setObjRotation(effect->unk104, source->unk64);
 }
+

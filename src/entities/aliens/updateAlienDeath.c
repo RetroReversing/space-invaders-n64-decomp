@@ -1,4 +1,5 @@
-#include "common.h"
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 
 void enableObj(void *);
 void disableObj(void *);
@@ -55,3 +56,4 @@ typedef struct {
     copyObjectPosition(alien->f74, sp10);
     copyObjectPosition(alien->f78, sp10);
 }
+

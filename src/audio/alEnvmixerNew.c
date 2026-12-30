@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800378BC in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8009528C in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8001FD8C in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -79,3 +79,4 @@ extern void *alEnvmixerParam;
     *(s32 *)((s8 *)envmix + 0x40) = 0;
     *(s32 *)((s8 *)envmix + 0x44) = 0;
 }
+

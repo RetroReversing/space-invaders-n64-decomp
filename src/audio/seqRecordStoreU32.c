@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* fitted from the matched look-alike func_800270BC in V-RALLY (100% similar) by autopilot */
 /* identical to seqRecordStoreU32 in V-RALLY-PAL (local match library) (matched), with its names changed by decompdecomp */
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2 -g3, tried by autopilot */
@@ -23,3 +23,4 @@ typedef s32 M2C_UNK32;
     M2C_FIELD(record, s8 *, 4) = (s8) (value >> 0x10);
     M2C_FIELD(record, s8 *, 4) = (s8) (value >> 0x18);
 }
+

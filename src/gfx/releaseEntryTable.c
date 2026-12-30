@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjReleasedFlag(void *); /* matched callee */
 void beginEntryRelease(void); /* matched callee */
 
@@ -17,3 +17,4 @@ extern s8 D_800AFA16[];
     }
     return 0;
 }
+

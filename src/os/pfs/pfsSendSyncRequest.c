@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 scMsgQueue[];
 extern void osCreateMesgQueue(void *mq, void *msg, s32 count);
 extern s32 osSendMesg(void *mq, void *msg, s32 flag);
@@ -23,3 +23,4 @@ void pfsSendSyncRequest(void)
     osSendMesg(scMsgQueue, &req, 1);
     osRecvMesg(replyQueue, 0, 1);
 }
+

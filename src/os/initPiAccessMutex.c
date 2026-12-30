@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8002A700 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80098330 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8001A100 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -117,3 +117,4 @@ extern M2C_UNK piAccessQueue;
     osCreateMesgQueue(&piAccessQueue, &piAccessMsg, 1);
     osSendMesg(&piAccessQueue, 0, 0);
 }
+

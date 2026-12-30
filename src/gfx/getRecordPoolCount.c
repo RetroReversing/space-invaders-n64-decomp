@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 recordPoolEnd;
 extern s32 nextQueueRecord;
 
@@ -7,3 +7,4 @@ extern s32 nextQueueRecord;
 s32 getRecordPoolCount(void) {
     return (s32) ((recordPoolEnd - nextQueueRecord) * 0x38E38E39) >> 1;
 }
+

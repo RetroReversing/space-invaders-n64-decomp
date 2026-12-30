@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 D_8006DD40;
 typedef union { struct { unsigned int w0; unsigned int w1; } words; long long force_structure_alignment; } Gfx;
 #ifndef _SHIFTL
@@ -43,3 +43,4 @@ typedef union { struct { unsigned int w0; unsigned int w1; } words; long long fo
         *dlPtr = dl;
     }
 }
+

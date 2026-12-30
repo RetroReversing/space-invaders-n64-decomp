@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -23,3 +23,4 @@ void *findPlayerById();                              /* extern */
 /* Returns the byte at offset 2 of the record findPlayerById finds; its meaning is not yet known. */ /* Returns the byte at offset 2 of the player record with the id of the player-finding helper (findPlayerById); the field's meaning is not yet known. */ u8 getPlayerByte2(void) {
     return M2C_FIELD(findPlayerById(), u8 *, 2);
 }
+

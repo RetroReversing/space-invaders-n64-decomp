@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 freeHeapEntry(s32);
 s32 findHeapEntryIndex(s32);
 extern s32 gSpriteTable;
@@ -26,3 +26,4 @@ extern u16 spriteObjTable;
     }
     gSpriteTable = 0;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -25,3 +25,4 @@ extern M2C_UNK piCmdBuf;
 /* Creates the PI (cartridge DMA) manager at priority 0x96, with a command queue of 50 messages. */ void nuPiInit(void) {
     osCreatePiManager(0x96, &piCmdQueue, &piCmdBuf, 0x32);
 }
+

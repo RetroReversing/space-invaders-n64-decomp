@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8001A510 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to osYieldThread in POLARISSNOCROSS (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80066240 in PAPER MARIO (local match library) (matched), with its names changed by decompdecomp */
@@ -78,3 +78,4 @@ static inline char *inline_fn()
   __osEnqueueAndYield(&__osRunQueue, 2);
   __osRestoreInt(savedInt);
 }
+

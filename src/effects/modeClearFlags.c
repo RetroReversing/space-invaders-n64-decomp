@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Mode-script command 0x04: clears the flag word behind each of the seven flag pointers in the entry. */ void modeClearFlags(void *entry) {
     s32 *flag;
 
@@ -32,3 +32,4 @@
         *flag = 0;
     }
 }
+

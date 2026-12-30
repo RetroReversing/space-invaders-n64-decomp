@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void clearEffectQuads(s32);
 void releaseEffectQuads(s32);
 void sendSchedSyncRequest(void);
@@ -19,3 +19,4 @@ extern s8 D_80070438;
     setActiveModeTable(6);
     D_80070438 = 1;
 }
+

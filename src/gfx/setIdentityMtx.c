@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Sets the 4x4 matrix mtx to the identity: ones on the diagonal, zeros elsewhere. */ void setIdentityMtx(s32 mtx[4][4]) {
     mtx[0][1] = 0;
     mtx[0][2] = 0;
@@ -19,3 +19,4 @@
     mtx[3][3] = 0x3F800000;
     *(volatile s32 *)&mtx[3][3] = 0x3F800000;
 }
+

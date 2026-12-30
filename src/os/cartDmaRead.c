@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u16 type;
     u8 pri;
@@ -44,3 +44,4 @@ void cartDmaRead(u32 romAddr, void *dramAddr, s32 size) {
     osEPiStartDma(handler, &dmaIoMesg, 0);
     osRecvMesg(&dmaMesgQ, &dmaMesg, 1);
 }
+

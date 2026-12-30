@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 noHitCheck(s32);
 s32 noObjectHitCheck(s32);
 s32 noMaskHitCheck(s32);
@@ -68,3 +68,4 @@ s32 findObjectEntryHit(s32);
     }
     return hit;
 }
+

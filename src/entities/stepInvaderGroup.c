@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     f32 x;
     f32 y;
@@ -105,3 +105,4 @@ void soundCommand(s32 id, Vec3f *pos, s32 a2, s32 a3, s32 a4);
     group->sfxPos.z = group->objs[0]->pos.z;
     soundCommand(0xFA1, &group->sfxPos, 0, 0, 0);
 }
+

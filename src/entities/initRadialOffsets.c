@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 f32 sinAngle(s32);
 typedef struct { f32 x, y, z; } Vec3f;
 typedef struct { s32 w[5]; } Copy5;
@@ -19,3 +19,4 @@ void initRadialOffsets(StructA *obj) {
         obj->unk98[i].y = sinAngle(obj->unk78[i]) * 20.0f;
     }
 }
+

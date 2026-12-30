@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80033040 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8001F550 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80026C20 in WORMS ARMAGEDDON (local match library) (matched), with its names changed by decompdecomp */

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern f32 overlapAXMin;
 extern f32 overlapAYMin;
 extern f32 overlapAXMax;
@@ -38,3 +38,4 @@ extern f32 overlapBYMax;
 } else {
         return 1;
     }}
+

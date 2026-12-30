@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[0x4];
     s32 *unk4;
@@ -20,3 +20,4 @@ void setSpritePlacement(s32, u16, u16, u16, u16);
 
     setSpritePlacement(sprite, entry->unkA, entry->unkE, entry->unk12, entry->unk16);
 }
+

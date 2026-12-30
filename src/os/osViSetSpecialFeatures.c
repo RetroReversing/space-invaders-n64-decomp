@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8001AF70 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80066E60 in PAPER MARIO (local match library) (matched), with its names changed by decompdecomp */
 /* identical to osViSetSpecialFeatures in MarioTennis (local match library) (matched), with its names changed by decompdecomp */
@@ -157,3 +157,4 @@ void __osRestoreInt(u32);
 
     __osRestoreInt(saveMask);
 }
+

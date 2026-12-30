@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Converts a string of in-game font codes to ASCII: 0x10-0x19 become digits, 0x1A-0x33 become
  * letters, 0x34-0x41 map to punctuation and anything else becomes a space. The output is
  * terminated after the last glyph written. */

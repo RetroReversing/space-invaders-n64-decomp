@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void loadPaletteEntries(u16 *, u8 *, u16, u16); /* matched callee */
 
 typedef struct {
@@ -21,3 +21,4 @@ extern s32 textureEntries;
     p->f4 = entryCount;
     loadPaletteEntries(buffer, p->fC, f2, entryCount);
 }
+

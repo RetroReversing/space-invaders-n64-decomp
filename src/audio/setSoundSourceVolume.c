@@ -1,5 +1,5 @@
-#include "common_local_source_1047972020688.h"
-
+#include "decompdecomp_sync_b5d26550af6ed14494f2.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -40,3 +40,4 @@ extern char sndSources[];
     M2C_FIELD(source, s8 *, 0x21) = volume;
     setVoiceVolume(M2C_FIELD(source, s32 *, 4), ((u32) ((volume & 0xFF) * M2C_FIELD(source, u8 *, 0x20)) >> 7) & 0xFF);
 }
+

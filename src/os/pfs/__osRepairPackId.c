@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80026E38 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8001D798 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to __osRepairPackId in POLARISSNOCROSS (local match library) (matched), with its names changed by decompdecomp */
@@ -219,3 +219,4 @@ static inline static u16 inline_fn(u16 *arg0)
 
   return 0;
 }
+

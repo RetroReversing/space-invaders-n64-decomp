@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80025810 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80026740 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80094450 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -102,3 +102,4 @@ void osInvalDCache(void *, s32);
     }
     return 0;
 }
+

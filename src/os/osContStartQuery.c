@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* adapted from similar verified C in osContStartQuery in V-RALLY-PAL (matched), with its names changed by decompdecomp */
 extern s32 __osPackRequestData(s32);
 extern s32 osRecvMesg(s32, s32, s32);
@@ -27,3 +27,4 @@ extern u8 __osContLastCmd;
     releasePiAccess();
     return status;
 }
+

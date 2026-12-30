@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 clearSpriteSlotCount(void);
 void teardownStage(void);
 void stopTypewriterText(void);
@@ -56,3 +56,4 @@ extern s32 D_8006E2E4;
     nextGameState = 0;
     return 0;
 }
+

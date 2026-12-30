@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80037380 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80094D50 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8001F850 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -7606,3 +7606,4 @@ void func_80056748(ALSave *f);
         filter->fcvec.fccoef[tap] = (s16)(fcPow * 16384);
     }
 }
+

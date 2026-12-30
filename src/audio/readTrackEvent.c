@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 readWordLE(u8 *arg0);
 extern void startNote(void);
 extern void applySeqCommand(void);
@@ -173,3 +173,4 @@ typedef struct Event {
     track->cur = cursor;
     return handled;
 }
+

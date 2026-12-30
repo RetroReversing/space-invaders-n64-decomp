@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 gPlayers[];
 
 /* Returns the stat at +0x8C of the active player record whose id (+0x28) equals playerId, or 0 if no active player has that id. Records are 0xC0 bytes, four players. */ s32 getPlayerStatById(s32 playerId) {
@@ -13,3 +13,4 @@ extern u8 gPlayers[];
     }
     return 0;
 }
+

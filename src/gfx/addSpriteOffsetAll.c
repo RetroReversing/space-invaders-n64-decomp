@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 lastSpriteOffset;
 extern u16 spriteObjTable;
 extern u32 spriteObjCount;
@@ -22,3 +22,4 @@ extern u32 spriteObjCount;
         } while (index < spriteCount);
     }
 }
+

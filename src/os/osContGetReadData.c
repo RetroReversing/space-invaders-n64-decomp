@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800264C8 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80092618 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80017D68 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -104,3 +104,4 @@ extern u8 __osMaxControllers;
         pad->stick_y = response.stick_y;
     }
 }
+

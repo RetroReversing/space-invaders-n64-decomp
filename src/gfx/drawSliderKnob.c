@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 drawColoredBox(); /* extern */
 
 typedef struct {
@@ -26,3 +26,4 @@ void drawSliderKnob(SliderArgs *slider) {
     drawColoredBox(slider->track);
     drawColoredBox(slider->knob);
 }
+

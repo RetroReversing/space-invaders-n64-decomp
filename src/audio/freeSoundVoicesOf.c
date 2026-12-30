@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 freeSoundVoice(s32 *, s32);
 extern s32 sndVoices[];
 extern u8 D_800ABF84[];
@@ -22,3 +22,4 @@ void freeSoundVoicesOf(s32 owner) {
         voice += 0x4;
     } while (offset < 0x800U);
 }
+

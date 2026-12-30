@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -24,3 +24,4 @@ s32 findHeapEntryIndex(s32);                             /* extern */
 /* Frees the heap entry whose id is stored at +4 of slot, looking up its index first. */ void freeHeapEntryById(void *slot) {
     freeHeapEntry(findHeapEntryIndex(*M2C_FIELD(slot, s32 **, 4)));
 }
+

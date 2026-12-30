@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 active;
     u8 pad1[7];
@@ -25,3 +25,4 @@ s32 findMovingObjNearX(f32 *xPos) {
     }
     return -1;
 }
+

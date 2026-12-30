@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 spawnTextBox(s32, void *, void *, char *, s32, s32);
 extern s32 handleSlot0[];
 extern s32 handleSlot1;
@@ -17,3 +17,4 @@ extern s32 D_800BFF38;
         handleSlot1 = spawnTextBox(D_800BFF38, &D_8006E622, &D_8006E626, "^cb^ENERGY DRAIN!^ce^", 1, 0);
     }
 }
+

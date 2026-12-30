@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setTextString(s32, char *);
 s32 sprintf(char *, const char *, ...);
 

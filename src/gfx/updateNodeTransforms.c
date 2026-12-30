@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void resetMtx34(void *);
 void addMtx34Translation(void *, void *);
 void copyMat34(void *, void *);
@@ -94,3 +94,4 @@ void updateNodeTransforms(u16 index, u16 parentIndex, Node *nodes, Mtx *worldMat
         index = node->sibling;
     } while (index != 0xFF);
 }
+

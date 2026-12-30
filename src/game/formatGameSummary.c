@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 gTotalShots[];
 extern s32 gTotalHits[];
 extern s32 gTotalKills[];
@@ -64,3 +64,4 @@ char *strcpy(char *dst, const char *src);
         break;
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[2];
     u8 unk2;
@@ -28,3 +28,4 @@ u8 isSeqTrackFlagged(Track *);
             return 4;
     }
 }
+

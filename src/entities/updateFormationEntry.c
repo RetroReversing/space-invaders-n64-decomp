@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 D_800B5148;
 void setObjPosition(void *, void *);
 
@@ -106,3 +106,4 @@ void updateFormationEntry(EntryFormation *formation) {
         formation->activeCount = 0;
     }
 }
+

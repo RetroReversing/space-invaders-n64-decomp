@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     s32 unk0;
     u16 inUse;
@@ -85,3 +85,4 @@ extern SndEntry sndVoices[128];
     }
     return 0;
 }
+

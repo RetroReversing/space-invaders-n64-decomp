@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Returns the glyph whose key matches the character, or the table's first glyph when none does. */
 FontGlyph *findFontEntry(FontTable *table, u8 key) {
     s32 i;
@@ -11,3 +11,4 @@ FontGlyph *findFontEntry(FontTable *table, u8 key) {
     }
     return table->entries;
 }
+

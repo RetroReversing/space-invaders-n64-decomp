@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -22,3 +22,4 @@ void addPosRefOffset(void *, s32, s32); /* matched callee */
 /* Adds the object's x and y offsets (at 0xA and 0xE) to the position pointers it refers to. */ void applyPosOffset(void *obj) {
     addPosRefOffset(*M2C_FIELD(obj, void ***, 4), (s32) M2C_FIELD(obj, s16 *, 0xA), (s32) M2C_FIELD(obj, s16 *, 0xE));
 }
+

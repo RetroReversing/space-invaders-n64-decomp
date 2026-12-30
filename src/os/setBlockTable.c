@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 extern s8 D_8009F658;
 extern s8 blockTableCount;
@@ -14,3 +14,4 @@ extern s32 framebufferAddr;
     D_800B9C52 = 0;
     framebufferAddr = *table;
 }
+

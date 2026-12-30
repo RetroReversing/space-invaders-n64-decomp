@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 fleetSlots[];
 extern u8 D_800C02D2;
 extern s32 fleetWave;

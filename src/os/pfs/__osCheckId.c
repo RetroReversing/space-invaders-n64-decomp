@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800227B4 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80027454 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80099504 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -89,3 +89,4 @@ s32 bcmp(void *, s32 *, s32);
     }
     return (bcmp((char *) pfs + 0xC, idBuf, 0x20) != 0) * 2;
 }
+

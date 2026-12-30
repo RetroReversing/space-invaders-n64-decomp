@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void queuePfsRequest(s32 channel, s32 unused, s32 value16, s32 value32, u16 flag);
 extern u8 D_8007016C;
 
@@ -13,3 +13,4 @@ void queuePlayerPfsRequest(s32 playerIndex, s32 reserved, s32 value16, s32 value
         }
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct Node {
     u8 unk0[0xC];
     s32 unkC;
@@ -76,3 +76,4 @@ extern Seq *seqTracks[];
     }
     return 0;
 }
+

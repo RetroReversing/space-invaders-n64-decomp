@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 gPlayers[];
 
 /* Returns the lives byte (offset 0x85) of the active gPlayers entry whose id matches playerId, or 0 if none does. Each entry is 0xC0 bytes. */ s32 getPlayerLives(s32 playerId) {
@@ -13,3 +13,4 @@ extern u8 gPlayers[];
     }
     return 0;
 }
+

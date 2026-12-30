@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[0x10];
     s16 unk10;
@@ -52,3 +52,4 @@ extern s32 D_800E45B8;
     typewriterLine = 0;
     typewriterCol = 0;
 }
+

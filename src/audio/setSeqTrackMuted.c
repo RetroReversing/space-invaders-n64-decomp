@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern void sndAssert(char *, char *, s32);
 extern u8 isSeqTrackFlagged(u16 *);
 extern u16 *seqTracks[];
@@ -39,3 +39,4 @@ s32 setSeqTrackMuted(u8 trackIdx, u8 mute) {
     }
     return 0;
 }
+

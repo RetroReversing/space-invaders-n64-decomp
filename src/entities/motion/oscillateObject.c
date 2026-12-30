@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern void setObjPosition(void *, void *);
 extern s32 soundCommand(s32, void *, s32, s32, s32);
 extern f32 oscillateSpeedTable[];
@@ -41,3 +41,4 @@ void oscillateObject(Obj *obj) {
     setObjPosition(obj->handle, &obj->offset);
     soundCommand(0xFA1, &obj->offset, 0, 0, 0);
 }
+

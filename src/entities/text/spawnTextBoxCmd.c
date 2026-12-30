@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -26,3 +26,4 @@ s32 spawnTextBox(s32, s32, s32, s32, s32, s32);    /* extern */
     handleOut = M2C_FIELD(entry, s32 **, 4);
     *handleOut = spawnTextBox(*M2C_FIELD(entry, s32 **, 8), M2C_FIELD(entry, s32 *, 0xC), M2C_FIELD(entry, s32 *, 0x10), *M2C_FIELD(entry, s32 **, 0x14), (s32) M2C_FIELD(entry, u8 *, 0x1B), (s32) M2C_FIELD(entry, u8 *, 0x1F));
 }
+

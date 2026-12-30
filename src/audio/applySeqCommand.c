@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct Node {
     u8 flags;
     u8 b1;
@@ -81,3 +81,4 @@ s32 setVoicePan(s32, s8);
     }
     return 1;
 }
+

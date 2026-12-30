@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void nuScAddClient(void *, void *, s16);
 s32 osRecvMesg(void *, void *, s32);
 s32 getSchedTaskSlot1(void);
@@ -18,3 +18,4 @@ extern s32 D_800D9080;
     }
     nuScRemoveClient(client);
 }
+

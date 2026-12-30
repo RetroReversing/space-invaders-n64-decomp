@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800395AC in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80096BC4 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8002164C in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -111,3 +111,4 @@ extern double D_8009D3F0[8];
     *fracOut = (s16)(s32)((z - (double)(float)whole) * D_8009D478);
     return whole;
 }
+

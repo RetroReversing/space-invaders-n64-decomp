@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern f32 D_800BFF7C;
 extern f32 D_800C2BDC;
 
@@ -23,3 +23,4 @@ typedef struct {
     if (y + radius < negZ) { return 0; }
     return 1;
 }
+

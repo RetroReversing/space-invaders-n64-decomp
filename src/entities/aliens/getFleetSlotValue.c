@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern char fleetSlots[];
 
 /* Returns the s32 at offset 0x88 of fleet slot 0-3 as a float, or 0 if the slot is empty or out of range. */

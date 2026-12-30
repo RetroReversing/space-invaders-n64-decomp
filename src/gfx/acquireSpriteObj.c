@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     f32 unk00[3];
     f32 unk0C;
@@ -43,3 +43,4 @@ extern Entry_8004BB58 spriteObjPool[];
     }
     return NULL;
 }
+

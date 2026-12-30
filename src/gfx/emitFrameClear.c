@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 heapReservedBlock;
 typedef union { struct { unsigned int w0; unsigned int w1; } words; long long force_structure_alignment; } Gfx;
 #ifndef _SHIFTL
@@ -43,3 +43,4 @@ void emitFrameClear(void) {
     gDPFillRectangle(gfxDlWritePtr++, 0x10, 0x10, 0x26f, 0x1cd);
     gDPPipeSync(gfxDlWritePtr++);
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct Node {
     struct Node *next;
     s32 id;
@@ -33,3 +33,4 @@ void addScClient(Node *node, s32 clientId)
     tail->next = node;
     setInterruptsEnabled(savedInterrupts);
 }
+

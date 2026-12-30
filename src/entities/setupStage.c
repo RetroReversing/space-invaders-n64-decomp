@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 #define NULL ((void *)0)
 
 typedef struct {
@@ -254,3 +254,4 @@ void setupStage(s32 stageId) {
     stage->unk83 = stageId;
     soundCommand(0x3EC, 6, 0, 0, 0);
 }
+

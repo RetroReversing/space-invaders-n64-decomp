@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80016470 in Rayman 2 (matched), with its names changed by decompdecomp */
 /* identical to func_800864F0 in PPG CHEMICAL X (matched), with its names changed by decompdecomp */
 /* identical to func_800D7340 in NBA SHOWTIME (matched), with its names changed by decompdecomp */
@@ -64,3 +64,4 @@ void swapRecords(u32 size, u8 *a, u8 *b);
         gap = nextGap;
     }
 }
+

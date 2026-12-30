@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u32 flags;
     void *unk4;
@@ -110,3 +110,4 @@ extern BankSlot trackTable[16];
     D_8006E258 += bank->unk10;
     return 0;
 }
+

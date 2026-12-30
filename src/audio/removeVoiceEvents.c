@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to removeVoiceEvents in PGA European Tour (local match library) (matched), with its names changed by decompdecomp */
 /* identical to removeVoiceEvents in Premier Manager 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to removeVoiceEvents in RALLY CHALLENGE (local match library) (matched), with its names changed by decompdecomp */
@@ -53,3 +53,4 @@ M2C_UNK alUnlink(void *);                      /* extern */
     }
     setInterruptsEnabled(savedIntEnable);
 }
+

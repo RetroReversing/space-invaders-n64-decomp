@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 type;
     u8 group;
@@ -37,3 +37,4 @@ HitResult *testObjHitsOtherObj(PoolObj *self) {
     }
     return NULL;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void rotatePointXY(void *, s16);
 s32 sndAssert(char *, char *, s32);
 s32 atan2Angle(f32, f32);
@@ -38,3 +38,4 @@ extern u32 soundMaxDistSq;
     *outPan = 0;
     return 1;
 }
+

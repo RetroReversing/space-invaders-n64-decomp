@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to nuScEventBroadcast in SHADOWGATE64 (matched), with its names changed by decompdecomp */
 /* identical to nuScEventBroadcast in Mega Man 64 (matched), with its names changed by decompdecomp */
 /* identical to nuScEventBroadcast in RAZOR FREESTYLE (matched), with its names changed by decompdecomp */
@@ -31,3 +31,4 @@ void nuScEventBroadcast(u16 *eventMsg) {
         } while (client != NULL);
     }
 }
+

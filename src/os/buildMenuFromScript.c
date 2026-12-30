@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     void *w0;
     s16 h4;
@@ -137,3 +137,4 @@ void buildMenuFromScript(MenuScriptCtx *ctx) {
         cmd++;
     }
 }
+

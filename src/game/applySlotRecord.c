@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -22,3 +22,4 @@ void setSlotWord2(void *, s16); /* matched callee */
 /* Applies a slot record: its pointer at +4 is the slot, and its s16 at +8 is written to the slot's word at +2. */ void applySlotRecord(void *record) {
     setSlotWord2(*M2C_FIELD(record, void ***, 4), *M2C_FIELD(record, s16 **, 8));
 }
+

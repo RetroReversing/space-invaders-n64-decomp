@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 playSeqTrack(s32, s32, f32, s32);      /* extern */
 extern s32 D_800B0460;
 extern s32 D_800B0484;
@@ -52,3 +52,4 @@ typedef struct {
         }
     }
 }
+

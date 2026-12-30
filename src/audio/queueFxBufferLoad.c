@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8003A290 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80069990 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80097ADC in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -8274,3 +8274,4 @@ f32 func_80058FAC(ALDelay *d, s32 count);
     return cmd;
 
 }
+

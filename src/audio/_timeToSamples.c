@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -24,3 +24,4 @@ extern f64 D_8009D288;
 /* Converts a time in microseconds to a sample count using the synth's output rate (field 0x44), rounded down to a multiple of 16 samples. */ s32 _timeToSamples(void *synth, s32 microseconds) {
     return (s32) (f32) (((f64) ((f32) microseconds * (f32) M2C_FIELD(synth, s32 *, 0x44)) / D_8009D280) + D_8009D288) & ~0xF;
 }
+

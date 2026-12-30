@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Reverses the byte order of the 32-bit word at bytes in place (big-endian to little-endian or back). */ void swapWordBytes(u8 *bytes) {
     u8 tmp[4];
 
@@ -12,3 +12,4 @@
     bytes[2] = tmp[2];
     bytes[3] = tmp[3];
 }
+

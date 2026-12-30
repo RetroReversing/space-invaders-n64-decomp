@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setDigitSlotGlyph(void *, u8);
 void setObjBit0(void *);
 void clearObjBit0(void *);
@@ -68,3 +68,4 @@ void updateSoundEvents(void) {
         }
     }
 }
+

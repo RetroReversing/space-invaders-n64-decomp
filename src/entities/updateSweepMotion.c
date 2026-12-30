@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     void *unk0;
     u8 pad4[0x24];
@@ -46,3 +46,4 @@ extern s32 sweepFrameCount;
     }
     setObjPosition(sweeper->unk0, &sweeper->unk28);
 }
+

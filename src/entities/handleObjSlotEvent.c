@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjVec3(void *, f32, f32, f32); /* matched callee */
 void releaseEffect(void *); /* matched callee */
 s32 tickDyingEffect(s32, s32);
@@ -100,3 +100,4 @@ extern s32 loseLife;
             break;
     }
 }
+

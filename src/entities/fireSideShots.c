@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
 typedef s32 M2C_UNK;
@@ -107,3 +107,4 @@ extern M2C_UNK onBombHitEvent;
         D_8006E5E8 = 0;
     }
 }
+

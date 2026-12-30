@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Parses a signed decimal integer after skipping leading whitespace, stores a pointer to the first unparsed character in end, and returns the value. */ /* Parses a signed decimal integer after skipping leading whitespace, stores a pointer to the first unparsed character in end, and returns the value. */ s32 parseIntString(u8 *text, u8 **end) {
     s32 value;
     u8 signChar;
@@ -21,3 +21,4 @@
     }
     return value;
 }
+

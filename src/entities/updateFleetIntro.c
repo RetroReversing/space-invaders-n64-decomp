@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 void soundCommand(s32, void *, s32, s32, s32);
 
@@ -87,3 +87,4 @@ typedef struct {
     setObjPosition(fleet->m0, &fleet->m28);
     soundCommand(0xFA1, &fleet->m28, 0, 0, 0);
 }
+

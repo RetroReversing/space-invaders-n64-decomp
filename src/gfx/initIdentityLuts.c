@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 redLut[];
 extern u8 greenLut[];
 extern u8 blueLut[];
@@ -13,3 +13,4 @@ extern u8 blueLut[];
         blueLut[index] = index;
     }
 }
+

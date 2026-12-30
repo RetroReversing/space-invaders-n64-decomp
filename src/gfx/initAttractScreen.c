@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s8 *D_800E62F8;
 extern u16 D_8006E79A[];
 extern u8 D_8007016C;
@@ -186,3 +186,4 @@ s8 *allocFramePrim(s32, char *, char *, char *, char *, s32);
     D_800E4C44 = 1;
     D_800E62F8 = allocFramePrim(0xA00000, D_800D6754, D_800D99BC, D_800C0204, D_800D6918, 0);
 }
+

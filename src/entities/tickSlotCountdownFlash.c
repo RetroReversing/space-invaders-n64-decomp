@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void clearEffectQuads(s32);
 void releaseEffect(void *);
 void soundCommand(s32, s32, s32, s32, s32);
@@ -46,3 +46,4 @@ extern s32 slotFlashState[];
     slotFlashState[slot] = 6;
     soundCommand(0xBBF, 0, 5, 0, 0);
 }
+

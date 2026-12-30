@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
 typedef s32 M2C_UNK;
@@ -21,3 +21,4 @@ extern f32 m2c_fbits;
 void setObjField0F4(void *obj, s32 value) {
     M2C_FIELD(obj, s32 *, 0xF4) = value;
 }
+

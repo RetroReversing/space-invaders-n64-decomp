@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8002DFA0 in WRESTLEMANIA 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8001CD00 in FIGHTER DESTINY2 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to alFxPull in WIN BACK (local match library) (matched), with its names changed by decompdecomp */
@@ -1857,3 +1857,4 @@ static s32 L_INC[] = { 8192/4/128, 8192/4/128, 8192/2/128 };
     { Acmd *_a = (Acmd *)cmd++; _a->words.w0 = ((unsigned int) (((unsigned int)(10) & ((0x01 << (8)) - 1)) << (24))) | ((unsigned int) (((unsigned int)(outBuf) & ((0x01 << (24)) - 1)) << (0))); _a->words.w1 = ((unsigned int) (((unsigned int)(1728) & ((0x01 << (16)) - 1)) << (16))) | ((unsigned int) (((unsigned int)(outCount<<1) & ((0x01 << (16)) - 1)) << (0))); };
     return cmd;
 }
+

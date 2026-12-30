@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *);
 s32 getFormationSwayDir(void *);
 s32 findObjectHit(s32, void *);
@@ -88,3 +88,4 @@ typedef struct {
         setObjPosition(ent->f4, &ent->f8);
     }
 }
+

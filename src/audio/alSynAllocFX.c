@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80037BC0 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800604B0 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80091200 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -80,3 +80,4 @@ s32 storeFxParamType1(s32, s32, s32);
     filterAddSource(*(s32 *)(synth + 0x30), 2, *(s32 *)(synth + 0x34) + recOffset + 0x20);
     return *(s32 *)(synth + 0x34) + recOffset + 0x20;
 }
+

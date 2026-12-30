@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void disableObj(void *); /* matched callee */
 s32 countEffectsLeft(void); /* matched callee */
 void spawnBombHitEffect(void *); /* matched callee */
@@ -136,3 +136,4 @@ check_800:
     }
     return 0;
 }
+

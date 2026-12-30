@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern char padStates[];
 
 /* Returns the padStates entry for a port (0-3), or NULL if the port is out of range or its controller is not connected (byte 7 is -1). */ void *getConnectedPadState(u8 port) {
@@ -13,3 +13,4 @@ extern char padStates[];
     }
     return NULL;
 }
+

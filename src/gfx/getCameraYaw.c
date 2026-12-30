@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -24,3 +24,4 @@ extern void *gCamera;
 /* Returns the camera's yaw angle: atan2 of the view direction's x and z (dir at offsets 0x18 and 0x20 of gCamera). */ s16 getCameraYaw(void) {
     return atan2Angle(M2C_FIELD(gCamera, f32 *, 0x18), M2C_FIELD(gCamera, f32 *, 0x20));
 }
+

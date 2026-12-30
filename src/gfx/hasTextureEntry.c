@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 stringCompare(u8 *, u8 *); /* matched callee */
 u8 *strupr(u8 *); /* matched callee */
 extern u32 textureEntryCount;
@@ -19,3 +19,4 @@ extern u8 *texEntryTable;
     }
     return 0;
 }
+

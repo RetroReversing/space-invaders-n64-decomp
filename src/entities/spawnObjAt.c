@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjPosition(void *, void *); /* matched callee */
 void enableObj(void *); /* matched callee */
 u8 * findFreeMovingObj(void); /* matched callee */
@@ -61,3 +61,4 @@ typedef struct {
     setObjPosition(obj->unk4, (u8 *) &obj->unk8);
     return (u8 *) obj;
 }
+

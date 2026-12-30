@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* Stage 8 init hook: sets the UFO stage's starting timers, flags, positions and speeds. */
 void initUfoStage(void *stage) {
 
@@ -31,3 +31,4 @@ void initUfoStage(void *stage) {
     *(float *) ((char *) stage + 0xe4) = 150.0f;
     *(float *) ((char *) stage + 0xe8) = 150.0f;
 }
+

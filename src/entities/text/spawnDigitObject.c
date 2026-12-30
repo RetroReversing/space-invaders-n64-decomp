@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setObjectPosition(void *, s16, s16); /* matched callee */
 void setObjectKind(void *, u16); /* matched callee */
 void setDigitSlotGlyph(void *, s16); /* matched callee */
@@ -25,3 +25,4 @@ extern u16 D_800AFF28[];
     setDigitSlotGlyph(obj, 0);
     return obj;
 }
+

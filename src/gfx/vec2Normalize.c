@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct { f32 x; f32 y; } Vec2T;
 void vec2Scale(void *v, f32 s);
 f32 vec2Length(Vec2T *v);

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void drawMenuEntries(void);
 void stepMenuCursor(void *);
 void applyEffectStateRecord(void *);
@@ -59,3 +59,4 @@ typedef struct {
     }
     return D_800E73B8 < 2;
 }
+

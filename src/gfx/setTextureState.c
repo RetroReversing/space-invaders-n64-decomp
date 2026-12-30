@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef union {
     struct {
         unsigned int w0;
@@ -150,3 +150,4 @@ void setTextureState(Gfx **dlPtr, s16 texIndex) {
         *dlPtr = dl;
     }
 }
+

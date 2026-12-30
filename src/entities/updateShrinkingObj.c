@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void releaseEffectRef(void *);
 void setObjScale(void *, f32 *);
 
@@ -27,3 +27,4 @@ void setObjScale(void *, f32 *);
     *(s32 *)((s8 *)parent + 0xF4) = *(s32 *)((s8 *)parent + 0xF4) - 1;
     releaseEffectRef(obj);
 }
+

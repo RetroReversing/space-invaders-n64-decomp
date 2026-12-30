@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     s32 handle;         /* 0x00: osPfs channel handle */
     s32 unk4;
@@ -40,3 +40,4 @@ void pfsLoadSaveFile(void *arg0) {
     }
     osSendMesg(*(s32 *)((s8 *)arg0 + 8), 0, 0);
 }
+

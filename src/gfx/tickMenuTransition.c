@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 drawMenuEntries(void);
 extern s32 updateScreenFade(void);
 extern s8 D_80070445;
@@ -21,3 +21,4 @@ extern u16 fadeFrames;
     }
     return 0;
 }
+

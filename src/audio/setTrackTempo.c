@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern void sndAssert(char *, char *, s32);
 extern u32 soundParam;
 
@@ -25,3 +25,4 @@ extern Track *seqTracks[];
     track->unk34 = (u32) (((f32) soundParam * tempoScale * 4096.0f) / 1000.0f);
     return 0;
 }
+

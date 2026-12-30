@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 osSpTaskLoad();
 s32 clearRspSignal3();
 s32 osRecvMesg();
@@ -55,3 +55,4 @@ extern s32 D_800D8FF4;
         osSendMesg(*(s32 **)((char *)task + 0x10), *(void ***)((char *)task + 0x58), 1);
     }
 }
+

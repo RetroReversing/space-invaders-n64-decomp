@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800258C0 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80012740 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80094500 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -211,3 +211,4 @@ static void viMgrMain(void* arg);
         osSetThreadPri(0, old_pri);
     }
 }
+

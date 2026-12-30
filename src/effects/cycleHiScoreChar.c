@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setTextString(s32, char *);
 extern u8 D_80070235[];
 extern u8 D_80070236[];

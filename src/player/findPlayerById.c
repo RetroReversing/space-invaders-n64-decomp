@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 gPlayers[];
 
 /* Returns the active gPlayers entry (4 slots, 0xC0 bytes each) whose id matches playerId, or NULL. */ void *findPlayerById(s32 playerId) {
@@ -17,3 +17,4 @@ extern u8 gPlayers[];
     }
     return NULL;
 }
+

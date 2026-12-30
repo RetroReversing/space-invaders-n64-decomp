@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_800225E8 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80027288 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80099338 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -61,3 +61,4 @@ if(idBlock[14]!=sum||idBlock[15]!=inv){err=__osCheckPackId(pfs,block);if(err==10
 if(!(block[12]&1)){err=__osRepairPackId(pfs,block,repairedBlock);if(err!=0)return err;block=repairedBlock;if(!(block[12]&1))return 11;}
 bcopy(block,(u8*)pfs+0xc,0x20);pfs->version=((u8*)block)[0x1B];nbank=((u8*)block)[0x1A];pfs->dir_size=0x10;pfs->inode_size=8;pfs->status64=nbank;pfs->off60=nbank*2+3;pfs->bank=(pfs->status64+1)*8;pfs->off5c=pfs->bank+pfs->status64*8;
 err=__osContRamRead(pfs->channel,pfs->id,7,(u16*)((u8*)pfs+0x2c));if(err!=0)return err;return 0;}
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void freeSeqEvent(void *);
 void sndAssert(const char *, const char *, s32);
 void playSeqVoice(s32);
@@ -41,3 +41,4 @@ extern void *seqTracks[];
     seqLockDepth--;
     return 0;
 }
+

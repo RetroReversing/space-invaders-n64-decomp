@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 f32 sinAngle(s16);
 
 /* Rotates a 3x4 matrix about the Y axis by angle: mixes the x and z entries of each of its four rows. */ /* Rotates a 3x4 matrix about the Y axis by angle, applying the rotation to the first three columns of each of its four rows. */ void rotateMat34Y(f32 *m, s16 angle) {
@@ -23,3 +23,4 @@ f32 sinAngle(s16);
     m[9] = cosA * oldVal + sinA * m[11];
     m[11] = -sinA * oldVal + cosA * m[11];
 }
+

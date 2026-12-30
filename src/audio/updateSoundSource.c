@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     f32 x;
     f32 y;
@@ -93,3 +93,4 @@ s32 updateSoundSource(u16 arg0, Vec3 *arg1) {
     src->unk08 = D_8006E308;
     return 0;
 }
+

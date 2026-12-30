@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -23,3 +23,4 @@ M2C_UNK emptyModeEntryHook(s32, u16, u16, u16, s32);     /* extern */
 /* Runs one runModeTable entry: passes its pointer (+4) and its u16/halfword fields (+0xA, +0xE, +0x12, +0x16) to emptyModeEntryHook. */ void runModeEntry(void *entry) {
     emptyModeEntryHook(*M2C_FIELD(entry, s32 **, 4), M2C_FIELD(entry, u16 *, 0xA), M2C_FIELD(entry, u16 *, 0xE), M2C_FIELD(entry, u16 *, 0x12), (s32) M2C_FIELD(entry, u16 *, 0x16));
 }
+

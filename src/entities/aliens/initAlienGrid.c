@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void *allocGameMemory(s32);
 void clearAlienGrid(void);
 
@@ -40,3 +40,4 @@ extern s32 D_800E7690;
     alienCols = colCount;
     alienRows = rowCount;
 }
+

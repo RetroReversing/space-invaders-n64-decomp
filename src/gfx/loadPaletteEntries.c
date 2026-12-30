@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s32 packPaletteEntry(u16 *, u8, u8, u8, u8);
 
 /* Packs count RGBA colors (four bytes each) from colors into palette, starting at startIndex. */ void loadPaletteEntries(u16 *palette, u8 *colors, u16 count, u16 startIndex) {
@@ -11,3 +11,4 @@ s32 packPaletteEntry(u16 *, u8, u8, u8, u8);
         count--;
     }
 }
+

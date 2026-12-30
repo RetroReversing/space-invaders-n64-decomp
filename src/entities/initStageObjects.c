@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     s32 x;
     s32 y;
@@ -164,3 +164,4 @@ extern s32 slotCountdownCount;
     D_800B5B00 = 0;
     D_800B5B04 = 0x63;
 }
+

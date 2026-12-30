@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -39,3 +39,4 @@ block_4:
         M2C_FIELD(obj, s32 *, 0xDC) = playSeqTrack(seqId, *((M2C_UNK *)((s8 *)&seqTrackIds + (M2C_FIELD(obj, s32 *, 0x128) * 4))), M2C_FIELD(obj, s32 *, 0xE0), 2);
     }
 }
+

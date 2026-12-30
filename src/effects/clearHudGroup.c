@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void clearActiveFlag(u8 *);
 void clearObjBit0(void *);
 void freeHudTextSlot(s32);
@@ -396,3 +396,4 @@ extern u8 *D_800B056C;
         break;
     }
 }
+

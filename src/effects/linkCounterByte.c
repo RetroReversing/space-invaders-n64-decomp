@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -21,3 +21,4 @@ extern f32 m2c_fbits;
 /* Points the counter pointer at offset 4 of the entry to the byte at offset 0xB, the byte that addToCounterByte updates. */ void linkCounterByte(void *entry) {
     *M2C_FIELD(entry, u8 **, 4) = M2C_FIELD(entry, u8 *, 0xB);
 }
+

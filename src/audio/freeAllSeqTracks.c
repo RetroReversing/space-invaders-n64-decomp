@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern s32 seqTracks[];
 s32 freeSeqTrack(s32);
 
@@ -16,3 +16,4 @@ s32 freeAllSeqTracks(void) {
     }
     return 0;
 }
+

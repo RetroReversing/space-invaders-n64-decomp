@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -21,3 +21,4 @@ extern f32 m2c_fbits;
 /* Reads a little-endian 32-bit word from four consecutive bytes. */ s32 readWordLE(void *bytes) {
     return M2C_FIELD(bytes, u8 *, 0) + (M2C_FIELD(bytes, u8 *, 1) << 8) + (M2C_FIELD(bytes, u8 *, 2) << 0x10) + (M2C_FIELD(bytes, u8 *, 3) << 0x18);
 }
+

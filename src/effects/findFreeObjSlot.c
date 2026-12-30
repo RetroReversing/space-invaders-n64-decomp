@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 objSlots[];
 
 /* Returns the first unused object slot in objSlots, or NULL if all 30 are in use. */ u8 *findFreeObjSlot(void) {
@@ -22,3 +22,4 @@ loop_1:
     }
     return slot;
 }
+

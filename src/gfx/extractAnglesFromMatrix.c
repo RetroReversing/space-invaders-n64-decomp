@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* its saved C fitted to the target by autopilot */
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
@@ -47,3 +47,4 @@ f32 f32Sqrt(f32);                             /* extern */
     }
     atan2Angle(-M2C_FIELD(matrix, f32 *, 8), M2C_FIELD(matrix, f32 *, 0));
 }
+

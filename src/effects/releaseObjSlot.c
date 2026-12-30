@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad00[0x8];
     u8 unk08;
@@ -79,3 +79,4 @@ void releaseSpriteObj(void *);
         }
     }
 }
+

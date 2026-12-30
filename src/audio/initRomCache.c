@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8007A79C in BATTLETANX (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8004AA40 in I.S.S.98 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_8003BF64 in All Star Baseball 99 (local match library) (matched), with its names changed by decompdecomp */
@@ -34,3 +34,4 @@ extern M2C_UNK getRomCacheAddr;
     *outState = initFlag;
     return &getRomCacheAddr;
 }
+

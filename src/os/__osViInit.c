@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80024740 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80098210 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80023090 in NBA IN THE ZONE 2000 (local match library) (matched), with its names changed by decompdecomp */
@@ -129,3 +129,4 @@ extern void bzero(void *, s32);
     *(volatile u32 *)0xA4400000 = 0;
     __osViSwapContext();
 }
+

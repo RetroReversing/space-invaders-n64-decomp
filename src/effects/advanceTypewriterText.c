@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 char *strcpy(char *, char *);
 s32 soundCommand(s32, s32, s32, s32, s32);
 extern u8 *typewriterSourceLines[];
@@ -53,3 +53,4 @@ extern u16 typewriterLineCursor;
         soundCommand(0xC08, 0, 0, 0, 0);
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80023D40 in FIGHTER DESTINY2 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to __osPfsGetStatus in WRESTLEMANIA 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to __osPfsGetStatus in WIN BACK (local match library) (matched), with its names changed by decompdecomp */
@@ -49,3 +49,4 @@ extern s32 osRecvMesg(s32, void *, s32);
   }
   return dmaResult;
 }
+

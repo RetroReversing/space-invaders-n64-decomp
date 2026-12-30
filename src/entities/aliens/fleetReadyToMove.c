@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 unk0[0x14];
     u8 unk14;
@@ -29,3 +29,4 @@ s32 fleetReadyToMove(void) {
     }
     return ready;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8001D720 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80037E00 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800674F0 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
@@ -8137,3 +8137,4 @@ Acmd *_decodeChunk(Acmd *ptr, ALLoadFilter *f, s32 tsam, s32 nbytes, s16 outp, s
 
     return ptr;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern unsigned char rumblePakInited;
 void setTextString(s32, u8 *);
 void clearTextFlags(void);
@@ -172,3 +172,5 @@ typedef struct {
     }
     return 0;
 }
+
+

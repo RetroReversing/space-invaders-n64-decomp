@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     f32 x;
     f32 y;
@@ -10,3 +10,4 @@ typedef struct {
     volatile Vec3 uninitVec;
     return uninitVec.z < 1.0f;
 }
+

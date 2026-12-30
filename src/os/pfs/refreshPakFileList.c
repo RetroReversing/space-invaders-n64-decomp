@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u32 file_size;
     u32 game_code;
@@ -114,3 +114,4 @@ s32 refreshPakFileList(void) {
     }
     return 1;
 }
+

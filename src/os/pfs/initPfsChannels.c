@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[7];
     s8 unk7;
@@ -82,3 +82,4 @@ u8 initPfsChannels(void) {
     }
     return readyMask;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 gPlayers[];
 extern s32 activeEffectCount;
 extern s32 activeFlaggedEffectCount;
@@ -30,3 +30,4 @@ s32 isWaveCleared(void) {
     }
     return 0;
 }
+

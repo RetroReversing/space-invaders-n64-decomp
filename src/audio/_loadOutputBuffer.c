@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_8001FA64 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80069778 in NITRO64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800978C4 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -8290,3 +8290,4 @@ f32 _doModFunc(ALDelay *d, s32 count);
 
     return cmd;
 }
+

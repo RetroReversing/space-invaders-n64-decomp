@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct { s32 data; s16 word; u16 size; } ModelSlot;
 s16 openTextureEntry(s16, s32, s32);
 void setSlotBuffer(s16, u16 *, s16);
@@ -337,3 +337,4 @@ extern u16 *D_800AFF90;
         break;
     }
 }
+

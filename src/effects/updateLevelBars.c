@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setQuadReady(u8 *);
 void clearActiveFlag(u8 *);
 void setQuadColor(void *, s32);
@@ -138,3 +138,4 @@ extern u8 *player2BarQuads[4];
         }
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -23,3 +23,4 @@ M2C_UNK soundCommand(s32, s32, s32, s32, s32);     /* extern */
 /* Unpacks a sound command record (command id and four arguments) and passes it to soundCommand. */ void sendSoundCommand(void *msg) {
     soundCommand(M2C_FIELD(msg, s32 *, 4), M2C_FIELD(msg, s32 *, 8), M2C_FIELD(msg, s32 *, 0xC), M2C_FIELD(msg, s32 *, 0x10), M2C_FIELD(msg, s32 *, 0x14));
 }
+

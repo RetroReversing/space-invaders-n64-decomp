@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern char padStates[];
 
 /* Claims the first free slot in padStates (4 slots of 0x34 bytes; an id byte of -1 means free). Stores its index as the id, clears its counters, marks it in use, and returns the slot. Returns NULL if every slot is taken. */
@@ -30,3 +30,4 @@ loop_1:
     *(u8 *)entry |= 0x40;
     return slot;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 objSlots[];
 extern s32 D_800D75B4;
 
@@ -14,3 +14,4 @@ extern s32 D_800D75B4;
     }
     return 0;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 stateInfoTable;
 
 /* Finds the 4-byte entry for stateId in stateInfoTable (20 entries, the id is the first byte). Returns NULL if there is none. */ u8 *findStateInfo(s32 stateId) {
@@ -16,3 +16,4 @@ extern u8 stateInfoTable;
     }
     return NULL;
 }
+

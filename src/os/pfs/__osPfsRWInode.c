@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to __osPfsRWInode in RUGRATS IN PARIS (local match library) (matched), with its names changed by decompdecomp */
 typedef struct {
     s32 status;

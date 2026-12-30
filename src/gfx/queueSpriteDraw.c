@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void transformPointByMatrix(void *, void *, void *); /* matched callee */
 void *allocDrawRecord(void *);
 extern f64 D_80098108;
@@ -96,3 +96,4 @@ typedef struct Obj {
         rec->unk44 = sprite->unk0;
     }
 }
+

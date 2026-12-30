@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     char pad0[0x8];
     u8 unk8;
@@ -83,3 +83,4 @@ void updateObjFlags(void *, s32, s32);
     objSlotCount++;
     return piece;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 s16 allocTextureEntry(void);
 s16 openTextureEntry(s16, s32, s32);
 
@@ -12,3 +12,4 @@ s16 openTextureEntry(s16, s32, s32);
     }
     return openTextureEntry(slot, assetId, parentId);
 }
+

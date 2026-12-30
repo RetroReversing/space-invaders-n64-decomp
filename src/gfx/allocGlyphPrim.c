@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern u8 glyphPrimPool[];
 
 /* Returns the first free entry in glyphPrimPool and marks it in use, or NULL if the pool is full. */ u8 *allocGlyphPrim(void) {
@@ -25,3 +25,4 @@ loop_1:
     *inUseFlag = inUse;
     return prim;
 }
+

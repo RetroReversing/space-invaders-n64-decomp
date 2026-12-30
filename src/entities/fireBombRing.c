@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -58,3 +58,4 @@ extern M2C_UNK onBombHitEvent;
     } while ((u32) (shot & 0xFF) < 3U);
     soundCommand(0xBC2, 0, 1, 0, 0);
 }
+

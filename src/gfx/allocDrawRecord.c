@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 #define DRAW_RECORD_SIZE 0x54
 
 extern s32 drawRecordNext;

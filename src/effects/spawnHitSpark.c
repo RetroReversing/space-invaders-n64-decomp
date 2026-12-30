@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct Obj {
     u8 pad0[8];
     f32 x;
@@ -49,3 +49,4 @@ extern void handleObjSlotEvent(void);
         releaseEffect(spark);
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void storeQuadVtx(s32, s32, f32 *);
 void setQuadVtxUV(s32, s32, f32, f32);
 void setQuadVtxColor(s32, s32, s32);
@@ -84,3 +84,4 @@ typedef struct {
     setQuadVtxColor(D_800B0574, 3, 0x50508F);
     setQuadVtxUV(D_800B0574, 3, 0.0f, 0.0f);
 }
+

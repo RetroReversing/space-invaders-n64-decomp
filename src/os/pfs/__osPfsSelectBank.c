@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* identical to func_80025480 in WCW / nWo  REVENGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80026800 in WCW BACKSTAGE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800943E0 in Virtual Pool 64 (local match library) (matched), with its names changed by decompdecomp */
@@ -77,3 +77,4 @@ int __osContRamWrite(int a, int b, int c, char *d, int e);
         pfsState[0x65] = bank;
     }
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -25,3 +25,4 @@ M2C_UNK soundCommand(s32, void *, M2C_UNK, M2C_UNK, s32); /* extern */
     applyPartOffsets();
     soundCommand(M2C_FIELD(effect, s32 *, 0x10C), effect + 4, 0, 0, 0);
 }
+

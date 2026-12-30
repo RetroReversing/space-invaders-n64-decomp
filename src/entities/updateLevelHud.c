@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 unk0;
     u8 pad1[3];
@@ -47,3 +47,4 @@ extern s16 levelTextY;
     sprintf(levelLine, "^sb^LEVEL %d^ce^", ((levelIndex - 1) % 10) + 1);
     setTextString(levelNumberText, (u8 *) levelLine);
 }
+

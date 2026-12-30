@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     f32 x;
     f32 y;
@@ -104,3 +104,4 @@ void buildObjMatrix(void *unused, void *obj, Vec3 *forward, Vec3 *up, Mat34 *out
     out->m[1][1] = -out->m[1][1];
     normalizeVec3((Vec3 *)&out->m[0][3]);
 }
+

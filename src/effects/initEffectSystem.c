@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 void setQuadShadowType(void *, s32);
 void *allocSharedPoolSlot(void);
 void emptyEffectInit(void);
@@ -24,3 +24,4 @@ extern char objPool[];
     setQuadShadowType(effectQuadLeft[0], 5);
     setQuadShadowType(effectQuadLeft[1], 5);
 }
+

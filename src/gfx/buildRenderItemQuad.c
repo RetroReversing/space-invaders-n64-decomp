@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     s16 ob[3];
     u16 flag;
@@ -172,3 +172,4 @@ void expandMtx34(f32 *src, void *dst);
     nextDrawEntry->m8 = rgba;
     nextDrawEntry++;
 }
+

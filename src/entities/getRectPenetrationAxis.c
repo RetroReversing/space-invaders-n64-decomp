@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 extern f32 D_800B04C0;
 extern f32 D_800B04C4;
 extern f32 D_800B04C8;
@@ -41,3 +41,4 @@ extern f32 D_800B04EC;
     *penetrationOut = D_800B04E4;
     return 4;
 }
+

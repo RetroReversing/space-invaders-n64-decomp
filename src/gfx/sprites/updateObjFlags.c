@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -21,3 +21,4 @@ extern f32 m2c_fbits;
 /* Clears the flags word at offset 0xF8 of obj except the bits in keepMask, then ORs in setBits. */ void updateObjFlags(void *obj, s32 keepMask, s32 setBits) {
     M2C_FIELD(obj, s32 *, 0xF8) = (s32) ((M2C_FIELD(obj, s32 *, 0xF8) & keepMask) | setBits);
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[0x4];
     f32 unk4;
@@ -57,3 +57,4 @@ s32 atan2Angle(f32, f32);
     setObjRotation(homing->unk104, sp10);
     setObjPosition(homing->unk104, &homing->unk4);
 }
+

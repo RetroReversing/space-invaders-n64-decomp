@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -21,3 +21,4 @@ extern f32 m2c_fbits;
 /* Stores the depth value at offset 4 of a quad object. */ /* Stores the depth value at offset 4 of a quad object; drawQuadObj uses it when sorting. */ void setQuadDepth(void *quad, s16 depth) {
     M2C_FIELD(quad, s16 *, 4) = depth;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 typedef struct {
     u8 pad0[0x3C];
     s32 unk3C;
@@ -46,3 +46,4 @@ extern s32 fleetWave;
     }
     return -1;
 }
+

@@ -1,5 +1,5 @@
-#include "common.h"
-
+#include "decompdecomp_sync_661a79bde63b2728ad0e.h"
+#line 1 "func.c"
 /* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
 #ifndef M2C_DEFINES
 #define M2C_DEFINES
@@ -23,3 +23,4 @@ extern void *gCurEntry;
 /* Stores a byte at offset 4 of the current entry (gCurEntry). */ void setCurEntryByte4(s8 value) {
     M2C_FIELD(gCurEntry, s8 *, 4) = value;
 }
+
